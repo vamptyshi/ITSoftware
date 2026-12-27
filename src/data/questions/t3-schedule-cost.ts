@@ -43,10 +43,10 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'According to Lecture 4, what is the main cause of conflict on projects and why?',
     options: [
-      'Schedule / delivering on time, because time has the least flexibility and passes no matter what happens',
-      'Procurement contracts, because legal clauses are difficult to read',
-      'Quality audits, because teams dislike inspections',
-      'Stakeholder registers, because they contain sensitive data',
+      'Schedule/time, because it has the least flexibility and passes continuously',
+      'Procurement contracts, because legal clauses and constructive changes are hard to interpret',
+      'Quality audits, because development teams resist random third-party process inspections',
+      'Stakeholder registers, because political sensitivity creates tension among senior managers',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -131,10 +131,10 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'Which of the following is a major advantage of the Precedence Diagramming Method (PDM/AON) over the Arrow Diagramming Method (ADM/AOA)?',
     options: [
-      'PDM supports all four dependency types (FS, SS, FF, SF) and avoids the need for dummy activities',
-      'PDM uses arrows to represent activities and nodes to represent dependencies',
-      'PDM automatically eliminates all resource overallocation',
-      'PDM only uses finish-to-start dependencies, making it simpler',
+      'PDM supports FS, SS, FF, and SF relationships and needs no dummy activities',
+      'PDM represents individual activities on arrows and uses dashed lines to model resource constraints',
+      'PDM automatically levels overallocated resources and computes project buffers without user input',
+      'PDM restricts network logic to finish-to-start links so critical paths are simpler to calculate',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -190,10 +190,10 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'On a Tracking Gantt chart (Lecture 4 Part II), what does a WHITE diamond symbol represent?',
     options: [
-      'A slipped milestone (completed later than originally planned)',
-      'A summary task completed ahead of schedule',
-      'A dummy activity with zero duration',
-      'A critical path task with zero float',
+      'A slipped milestone completed later than planned',
+      'A summary task completed ahead of its baseline schedule',
+      'A dummy activity with zero duration and no assigned resources',
+      'A critical path task with zero free slack and zero total slack',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -394,7 +394,7 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'A project currently has CPI = 1.15 and SPI = 0.85. How should you interpret the project’s status?',
     options: [
-      'Under budget (favorable cost performance) and behind schedule',
+      'Under budget and behind schedule',
       'Over budget and ahead of schedule',
       'Over budget and behind schedule',
       'Under budget and ahead of schedule',
@@ -423,10 +423,10 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'Conceptually, what does a To-Complete Performance Index (TCPI) of 1.25 (targeting BAC) tell the project manager?',
     options: [
-      'The team must achieve $1.25 of work value for every $1.00 spent on the remaining work to finish within the original BAC',
-      'The project is currently 25% ahead of schedule',
-      'The project is expected to finish 25% under budget',
-      'The project has already spent 125% of its management reserves',
+      'The team must earn $1.25 of value per $1.00 spent on remaining work to meet BAC',
+      'The project is currently progressing 25% faster than its planned baseline schedule',
+      'The project is forecasted to finish 25% below its originally approved cost baseline',
+      'The project has already consumed 125% of its contingency and management reserves',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -452,10 +452,10 @@ export const T3_QUESTIONS: Question[] = [
     question:
       'Which statement correctly distinguishes ETC (Estimate to Complete) from VAC (Variance at Completion)?',
     options: [
-      'ETC estimates how much MORE money is needed from now to finish (EAC - AC); VAC measures the expected budget surplus or deficit at completion (BAC - EAC)',
-      'ETC measures the total project cost from start to finish; VAC measures current schedule delay',
-      'ETC = BAC - EAC; VAC = EAC - AC',
-      'ETC and VAC are identical whenever CPI equals 1.0',
+      'ETC = remaining cost to finish (EAC - AC); VAC = expected budget variance at end (BAC - EAC)',
+      'ETC measures the total cumulative project cost from start to finish (BAC / CPI); VAC measures current schedule delay',
+      'ETC equals BAC minus EAC to show budget surplus; VAC equals EAC minus AC to show remaining spending',
+      'ETC and VAC always produce identical monetary values whenever the project’s CPI is greater than or equal to 1.0',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -939,10 +939,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Critical Path Method (CPM)',
     question: 'Define "Critical Path Method (CPM)".',
     options: [
-      'A network diagramming technique used to predict total project duration by identifying the longest path through the network diagram.',
-      'A bar chart displaying planned versus actual activity dates.',
-      'A statistical technique for selecting a representative sample of deliverables.',
-      'A project performance technique integrating scope, time, and cost data.',
+      'A network diagramming technique used to predict total project duration by determining the critical path.',
+      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
     ],
     correctAnswer:
       'A network diagramming technique used to predict total project duration by determining the critical path (the longest path through the network diagram with the least slack).',
@@ -975,10 +975,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Duration',
     question: 'Define "Duration" in project schedule management.',
     options: [
-      'The actual amount of time worked on an activity plus elapsed time.',
-      'The number of workdays or work hours required to complete a task.',
-      'The amount of time an activity can be delayed without delaying the project.',
-      'A significant project event that normally has zero length.',
+      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
+      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
+      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
+      'A time-phased budget that project managers use to measure and monitor cost performance.',
     ],
     correctAnswer:
       'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
@@ -1010,10 +1010,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Milestone',
     question: 'Define "Milestone".',
     options: [
-      'A significant event on a project that normally has no duration, used for setting schedule goals and monitoring progress.',
-      'A work package at the lowest level of the WBS.',
-      'A period-by-period chart showing resource utilization.',
-      'A buffer added to protect the project completion date.',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
     ],
     correctAnswer:
       'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
@@ -1046,9 +1046,9 @@ export const T3_QUESTIONS: Question[] = [
     question: 'Define "Total Slack (Total Float)".',
     options: [
       'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
-      'The amount of time an activity can be delayed without delaying the early start of any immediately following activity.',
-      'The difference between planned value and actual cost.',
-      'The extra time added as a feeding buffer in critical chain scheduling.',
+      'A network diagramming technique used to predict total project duration by determining the critical path.',
+      'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
+      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
     ],
     correctAnswer:
       'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
@@ -1080,9 +1080,9 @@ export const T3_QUESTIONS: Question[] = [
     question: 'Define "Free Slack (Free Float)".',
     options: [
       'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'The amount of time an activity can be delayed without delaying the final project completion date.',
-      'The total duration of the critical path.',
-      'The time saved by crashing an activity.',
+      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
+      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
     ],
     correctAnswer:
       'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
@@ -1114,9 +1114,9 @@ export const T3_QUESTIONS: Question[] = [
     question: 'Define "Crashing" in schedule management.',
     options: [
       'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost.',
-      'Performing sequential activities in parallel to shorten the schedule.',
-      'Delaying non-critical tasks to resolve resource overallocation.',
-      'Using optimistic, most likely, and pessimistic duration estimates.',
+      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
     ],
     correctAnswer:
       'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
@@ -1148,10 +1148,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'PERT (Program Evaluation and Review Technique)',
     question: 'Define "PERT (Program Evaluation and Review Technique)".',
     options: [
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using optimistic, most likely, and pessimistic estimates.',
-      'A method that considers limited resources and uses feeding and project buffers.',
-      'A tool for tracking actual versus planned costs using EV, PV, and AC.',
-      'A process improvement methodology targeting 3.4 defects per million opportunities.',
+      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
     ],
     correctAnswer:
       'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
@@ -1184,9 +1184,9 @@ export const T3_QUESTIONS: Question[] = [
     question: 'Define "Cost" in project management.',
     options: [
       'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
-      'The difference between revenues and expenditures.',
-      'The authorized budget assigned to scheduled work.',
-      'The ratio of earned value to actual expenditures.',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
     ],
     correctAnswer:
       'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
@@ -1218,10 +1218,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Reserves (Contingency & Management)',
     question: 'Define "Reserves" (including Contingency Reserves and Management Reserves).',
     options: [
-      'Dollars included in a cost estimate to mitigate cost risk: contingency reserves cover known unknowns (in cost baseline), while management reserves cover unknown unknowns (not in cost baseline).',
-      'Money already spent in the past that should not influence future investment decisions.',
-      'The total cost of ownership including development and ongoing support costs.',
-      'The authorized time-phased budget for baseline work packages only.',
+      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
+      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
     ],
     correctAnswer:
       'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns (included in the cost baseline), while management reserves cover unknown unknowns (not included in the cost baseline).',
@@ -1254,10 +1254,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Earned Value Management (EVM)',
     question: 'Define "Earned Value Management (EVM)".',
     options: [
-      'A project performance measurement technique that integrates scope, time, and cost data by comparing actual performance against baselines.',
-      'A financial selection method that discounts future cash flows to present value.',
-      'A schedule compression technique that overlaps sequential activities.',
-      'A quality control tool that traces defects back to their root causes.',
+      'A project performance measurement technique that integrates scope, time, and cost data to compare actual performance against project baselines.',
+      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
+      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
+      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
     ],
     correctAnswer:
       'A project performance measurement technique that integrates scope, time, and cost data to compare actual performance against project baselines.',
@@ -1289,10 +1289,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Cost Baseline',
     question: 'Define "Cost Baseline".',
     options: [
-      'A time-phased budget that project managers use to measure and monitor cost performance, including contingency reserves but not management reserves.',
-      'The initial rough order of magnitude estimate created during project selection.',
-      'The sum of all direct and sunk costs incurred so far.',
-      'The total price ceiling specified in a fixed-price incentive contract.',
+      'A time-phased budget that project managers use to measure and monitor cost performance.',
+      'A network diagramming technique used to predict total project duration by determining the critical path.',
+      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
+      'A product produced as part of a project, which can be product-related or process-related.',
     ],
     correctAnswer:
       'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
@@ -1324,10 +1324,10 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Life Cycle Costing',
     question: 'Define "Life Cycle Costing".',
     options: [
-      'Considering the total cost of ownership, or development plus ongoing support costs, for a project throughout its life cycle.',
-      'Estimating costs only for the coding and testing phases of software.',
-      'Calculating the break-even point of a make-or-buy decision.',
-      'Allocating overhead costs equally across all departments.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
+      'A network diagramming technique used to predict total project duration by determining the critical path.',
+      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
     ],
     correctAnswer:
       'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',

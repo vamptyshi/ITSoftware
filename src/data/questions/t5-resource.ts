@@ -74,9 +74,9 @@ export const T5_QUESTIONS: Question[] = [
       'In Herzberg’s Motivational-Hygiene Theory, which of the following is classified as a HYGIENE factor (causes dissatisfaction if missing, but does not motivate to do more if present)?',
     options: [
       'Larger salaries and health benefits',
-      'Achievement',
-      'Recognition',
-      'Responsibility and advancement',
+      'Personal achievement and challenging tasks',
+      'Public recognition for strong performance',
+      'Greater responsibility and career advancement',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -189,10 +189,10 @@ export const T5_QUESTIONS: Question[] = [
     question:
       'In a RACI chart, what is the strict rule regarding the "A" (Accountability) assignment for each task row?',
     options: [
-      'There can be ONLY ONE "A" entry per row to clarify who is accountable for the task',
-      'Every stakeholder in the row must receive an "A"',
-      'A task may have multiple "A" entries, but only one "R" entry',
-      'Only external suppliers can be assigned "A"',
+      'Only one \'A\' per row to clarify single accountability',
+      'Every key stakeholder in the row must be assigned an \'A\' for shared sign-off',
+      'A task may have multiple \'A\' entries, provided there is strictly only one \'R\' entry',
+      'Only external vendors or project sponsors may hold an \'A\' in a software RACI chart',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -307,9 +307,9 @@ export const T5_QUESTIONS: Question[] = [
       'According to Douglas Ross (Lecture 7 Part I), which of Stephen Covey’s 7 Habits differentiates good project managers from average or poor ones, emphasizing empathic listening?',
     options: [
       'Habit 5: Seek first to understand, then to be understood',
-      'Habit 1: Be proactive',
-      'Habit 3: Put first things first',
-      'Habit 7: Sharpen the saw',
+      'Habit 1: Be proactive and take responsibility for project outcomes',
+      'Habit 3: Put first things first by prioritizing urgent deliverables',
+      'Habit 7: Sharpen the saw through continuous technical and soft-skill training',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -724,9 +724,9 @@ export const T5_QUESTIONS: Question[] = [
     question: 'Define "Resource Loading".',
     options: [
       'The amount of individual resources an existing schedule requires during specific time periods.',
-      'A technique for resolving resource conflicts by delaying tasks to smooth resource usage.',
-      'A hierarchical structure identifying project resources by category and type.',
-      'A matrix mapping WBS work items to responsible team members.',
+      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
+      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
     ],
     correctAnswer:
       'The amount of individual resources an existing schedule requires during specific time periods.',
@@ -759,9 +759,9 @@ export const T5_QUESTIONS: Question[] = [
     question: 'Define "Resource Leveling".',
     options: [
       'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
-      'The amount of resources required by an existing project schedule per time period.',
-      'Adding extra workers to critical path tasks to finish earlier.',
-      'Assigning a single accountable person per row in a RACI matrix.',
+      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
+      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
+      'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
     ],
     correctAnswer:
       'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
@@ -793,10 +793,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Responsibility Assignment Matrix (RAM)',
     question: 'Define "Responsibility Assignment Matrix (RAM)".',
     options: [
-      'A matrix that maps the work of the project, as described in the WBS, to the people responsible for performing the work, as described in the OBS.',
-      'A table that tracks project requirements and their completion status.',
-      'A chart displaying stakeholder power versus interest.',
-      'A column chart showing the number of resources assigned over time.',
+      'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
+      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
+      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
+      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
     ],
     correctAnswer:
       'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
@@ -827,10 +827,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'RACI Chart',
     question: 'Define "RACI Chart" and explain its four letters.',
     options: [
-      'A type of RAM showing four key roles for tasks: Responsibility (does the task), Accountability (signs off/authority, only one per row), Consultation (provides info), and Informed (notified of status/results).',
-      'A risk analysis chart measuring Risk, Avoidance, Cost, and Impact.',
-      'A quality control chart tracking defects across four shifts.',
-      'A procurement scoring sheet comparing four supplier bids.',
+      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability, Consultation (who provides needed info), and Informed.',
+      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
     ],
     correctAnswer:
       'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
@@ -864,9 +864,9 @@ export const T5_QUESTIONS: Question[] = [
     question: 'Define "Emotional Intelligence (EI)".',
     options: [
       'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
-      'A test used to measure individual needs for achievement, affiliation, and power.',
-      'The legitimate hierarchical right to issue orders in an organization.',
-      'A structured review of team conflict-handling modes.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
     ],
     correctAnswer:
       'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
@@ -897,10 +897,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Intrinsic vs. Extrinsic Motivation',
     question: 'Define "Intrinsic Motivation" and "Extrinsic Motivation".',
     options: [
-      'Intrinsic motivation causes people to participate in an activity for their own enjoyment; extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
-      'Intrinsic motivation relies on salaries and bonuses; extrinsic motivation relies on personal enjoyment.',
-      'Intrinsic motivation is used in Theory X; extrinsic motivation is used in Theory Z.',
-      'Intrinsic motivation applies only to external stakeholders; extrinsic applies to internal staff.',
+      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
+      'A document containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
     ],
     correctAnswer:
       'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
@@ -932,10 +932,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Groupthink',
     question: 'Define "Groupthink".',
     options: [
-      'Conformance to the values or ethical standards of a group, which can make a project team stagnant when there are no conflicting viewpoints.',
-      'A brainstorming method using anonymous expert surveys.',
-      'The final adjourning stage of team development.',
-      'Collaborative problem solving that incorporates diverse perspectives.',
+      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
+      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
+      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
+      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
     ],
     correctAnswer:
       'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
@@ -966,10 +966,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Resource Histogram',
     question: 'Define "Resource Histogram".',
     options: [
-      'A column chart that shows the number of human or physical resources assigned to a project over time.',
-      'A bar chart of quality defects ordered from highest to lowest frequency.',
-      'A tree diagram subdividing project deliverables into work packages.',
-      'A line chart showing remaining sprint work day by day.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
+      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
     ],
     correctAnswer:
       'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
@@ -1000,10 +1000,10 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Team Charter',
     question: 'Define "Team Charter".',
     options: [
-      'A document created by core project team members (facilitated by the PM) to guide how the team will operate, including team values, communication guidelines, decision-making, and conflict resolution.',
-      'A document signed by the sponsor that formally authorizes the project to begin.',
-      'A legal contract between the buyer and an external consulting firm.',
-      'A register listing all project risks and risk owners.',
+      'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
     ],
     correctAnswer:
       'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
@@ -1035,9 +1035,9 @@ export const T5_QUESTIONS: Question[] = [
     question: 'Define "Power" in project resource management.',
     options: [
       'The potential ability to influence behavior to get people to do things they would not do otherwise.',
-      'A relation of harmony, conformity, accord, or affinity between two people.',
-      'The hierarchical breakdown of project deliverables.',
-      'The level of concern a stakeholder has about project outcomes.',
+      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'The amount of individual resources an existing schedule requires during specific time periods.',
     ],
     correctAnswer:
       'The potential ability to influence behavior to get people to do things they would not do otherwise.',

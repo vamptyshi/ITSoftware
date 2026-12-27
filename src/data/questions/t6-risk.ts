@@ -276,10 +276,10 @@ export const T6_QUESTIONS: Question[] = [
     question:
       'What is the core difference between a Risk and an Issue?',
     options: [
-      'A risk is a future uncertainty that may or may not occur (with negative or positive impact); an issue is a current problem that has already occurred and needs resolution.',
-      'A risk is always positive; an issue is always negative.',
-      'A risk is recorded in the issue log; an issue is recorded in the risk register.',
-      'Risks only occur during planning; issues only occur during closing.',
+      'A risk is an uncertain future event (+/-); an issue is a current problem needing resolution.',
+      'A risk is always a positive financial opportunity; an issue is always a negative technical defect.',
+      'A risk is tracked in the issue log during execution; an issue is tracked in the risk register during planning.',
+      'Risks only occur during project initiation and planning; issues only occur during monitoring and project closing.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -629,9 +629,9 @@ export const T6_QUESTIONS: Question[] = [
     question: 'Define "Project Risk".',
     options: [
       'An uncertainty that can have a negative or positive effect on meeting project objectives.',
-      'An already occurred problem that blocks project execution.',
-      'A predetermined fee added to a cost-reimbursable contract.',
-      'The difference between planned and actual schedule progress.',
+      'A product produced as part of a project, which can be product-related or process-related.',
+      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
+      'A time-phased budget that project managers use to measure and monitor cost performance.',
     ],
     correctAnswer:
       'An uncertainty that can have a negative or positive effect on meeting project objectives.',
@@ -664,9 +664,9 @@ export const T6_QUESTIONS: Question[] = [
     question: 'Define "Qualitative Risk Analysis".',
     options: [
       'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'Numerically simulating thousands of project outcomes using Monte Carlo distributions.',
-      'Eliminating a threat completely by changing the project plan.',
-      'Calculating the exact monetary payoff of each decision branch.',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
+      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
     ],
     correctAnswer:
       'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
@@ -698,10 +698,10 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Risk Register',
     question: 'Define "Risk Register".',
     options: [
-      'A document (often a table or spreadsheet) containing the results of various risk management processes, documenting potential risk events, root causes, triggers, responses, owners, probability, impact, and status.',
-      'A high-level summary of overall project risk exposure and trends.',
-      'A hierarchical breakdown of project risk categories.',
-      'A log of already occurred stakeholder issues.',
+      'A document containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
     ],
     correctAnswer:
       'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
@@ -732,10 +732,10 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Residual Risk vs. Secondary Risk',
     question: 'Define "Residual Risk" and "Secondary Risk".',
     options: [
-      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are new risks that are a direct result of implementing a risk response.',
-      'Residual risks are caused by a risk response; secondary risks remain after responses are implemented.',
-      'Residual risks are positive opportunities; secondary risks are negative threats.',
-      'Residual risks are covered by management reserves; secondary risks are sunk costs.',
+      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
     ],
     correctAnswer:
       'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
@@ -767,9 +767,9 @@ export const T6_QUESTIONS: Question[] = [
     question: 'Define "Expected Monetary Value (EMV)".',
     options: [
       'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes.',
-      'The present value of future cash inflows minus initial investment.',
-      'The maximum price a buyer will pay under a fixed-price incentive contract.',
-      'The ratio of earned value to actual cost.',
+      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
+      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
     ],
     correctAnswer:
       'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
@@ -800,10 +800,10 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Monte Carlo Analysis',
     question: 'Define "Monte Carlo Analysis".',
     options: [
-      'A quantitative risk simulation technique that simulates a model’s outcome many times (e.g., 5,000 iterations) to provide a statistical distribution of calculated results.',
-      'A qualitative tool that tracks the top ten project risks monthly.',
-      'A forecasting method based on anonymous expert questionnaires.',
-      'A chart showing correlation between two quality variables.',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
     ],
     correctAnswer:
       'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
@@ -834,10 +834,10 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Contingency Plan vs. Fallback Plan',
     question: 'Define "Contingency Plan" and "Fallback Plan".',
     options: [
-      'Contingency plans are predefined actions the team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and put into effect if attempts to reduce the risk are not effective.',
-      'Contingency plans are for unknown risks; fallback plans are for low-priority watch-list items.',
-      'Contingency plans are created after a crisis; fallback plans are created before project initiation.',
-      'Contingency plans and fallback plans are identical terms.',
+      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
+      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
     ],
     correctAnswer:
       'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
@@ -868,10 +868,10 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Risk Breakdown Structure (RBS)',
     question: 'Define "Risk Breakdown Structure (RBS)".',
     options: [
-      'A hierarchy of potential risk categories for a project.',
-      'A table ranking the top ten risks each month.',
-      'A deliverable-oriented grouping of all project work.',
-      'A hierarchical chart of project organizational units.',
+      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
+      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes.',
     ],
     correctAnswer:
       'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',

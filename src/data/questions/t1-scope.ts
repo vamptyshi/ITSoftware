@@ -246,10 +246,10 @@ export const T1_QUESTIONS: Question[] = [
     question:
       'What is the key difference between Control Quality and Validate Scope?',
     options: [
-      'Control Quality checks correctness and compliance with quality requirements first; Validate Scope obtains formal customer acceptance of verified deliverables.',
-      'Validate Scope checks internal code defects; Control Quality obtains formal sign-off from the project sponsor.',
-      'Control Quality is performed only after Validate Scope has been signed off by the client.',
-      'Validate Scope manages scope change requests; Control Quality creates the WBS dictionary.',
+      'Control Quality verifies deliverable correctness first; Validate Scope obtains formal customer acceptance.',
+      'Validate Scope checks internal code defects and runs unit tests first; Control Quality obtains formal sign-off from the project sponsor.',
+      'Control Quality is performed only after Validate Scope has been formally signed off by the client and project sponsor.',
+      'Validate Scope manages incoming scope change requests through the CCB; Control Quality creates and updates the WBS dictionary.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -728,9 +728,9 @@ export const T1_QUESTIONS: Question[] = [
     question: 'Define "Scope" in project management.',
     options: [
       'All the work involved in creating the products of the project and the processes used to create them.',
-      'A temporary endeavor undertaken to create a unique product, service, or result.',
-      'The approved time-phased budget used to measure and monitor cost performance.',
-      'The degree to which a set of inherent characteristics fulfills requirements.',
+      'The processes involved in defining and controlling what is or is not included in a project.',
+      'A product produced as part of a project, which can be product-related or process-related.',
+      'The highest-priority items from the product backlog selected to be completed within a single sprint.',
     ],
     correctAnswer:
       'All the work involved in creating the products of the project and the processes used to create them.',
@@ -764,9 +764,9 @@ export const T1_QUESTIONS: Question[] = [
     question: 'Define "Project Scope Management".',
     options: [
       'The processes involved in defining and controlling what is or is not included in a project.',
-      'The processes required to ensure timely completion of a project.',
-      'The processes required to ensure that the project is completed within an approved budget.',
-      'The art and science of identifying, analyzing, and responding to uncertainty.',
+      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
+      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
+      'A product produced as part of a project, which can be product-related or process-related.',
     ],
     correctAnswer:
       'The processes involved in defining and controlling what is or is not included in a project.',
@@ -799,10 +799,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Deliverable',
     question: 'Define "Deliverable".',
     options: [
-      'A product produced as part of a project, which can be product-related (hardware/software) or process-related (planning documents/meeting minutes).',
-      'A significant event in a project that normally has zero duration.',
-      'A task at the lowest level of the WBS used for cost accounting.',
-      'A formal request to modify project baselines.',
+      'A product produced as part of a project, which can be product-related or process-related.',
+      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
+      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
+      'The processes involved in defining and controlling what is or is not included in a project.',
     ],
     correctAnswer:
       'A product produced as part of a project, which can be product-related (such as hardware or software) or process-related (such as a planning document or meeting minutes).',
@@ -834,9 +834,9 @@ export const T1_QUESTIONS: Question[] = [
     question: 'Define "Work Breakdown Structure (WBS)".',
     options: [
       'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
-      'A schematic display of logical relationships and sequencing among project activities.',
-      'A table that lists requirements, their attributes, and their current status.',
-      'A hierarchical chart showing which organizational units are responsible for work items.',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
+      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
     ],
     correctAnswer:
       'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
@@ -870,9 +870,9 @@ export const T1_QUESTIONS: Question[] = [
     question: 'Define "Work Package".',
     options: [
       'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
-      'A summary group of related projects managed in a coordinated manner.',
-      'A formal contract clause specifying deliverables and pricing.',
-      'A buffer placed at the end of a critical chain to protect the project finish date.',
+      'All the work involved in creating the products of the project and the processes used to create them.',
+      'The processes involved in defining and controlling what is or is not included in a project.',
+      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
     ],
     correctAnswer:
       'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
@@ -904,10 +904,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'WBS Dictionary',
     question: 'Define "WBS Dictionary".',
     options: [
-      'A document that provides detailed information about each WBS item, clarifying the work involved.',
-      'A glossary of common project communication terminology.',
-      'A table tracking stakeholder power and interest levels.',
-      'A list of all potential risks and their root causes.',
+      'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
     ],
     correctAnswer:
       'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
@@ -939,10 +939,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Requirements Traceability Matrix (RTM)',
     question: 'Define "Requirements Traceability Matrix (RTM)".',
     options: [
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure all requirements are addressed.',
-      'A matrix mapping project work from the WBS to the people responsible in the OBS.',
-      'A grid classifying stakeholders by their level of authority and concern.',
-      'A chart ordering defect categories by frequency of occurrence.',
+      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'A product produced as part of a project, which can be product-related (such as hardware or software) or process-related (such as a planning document or meeting minutes).',
+      'A network diagramming technique used to predict total project duration by determining the critical path (the longest path through the network diagram with the least slack).',
+      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
     ],
     correctAnswer:
       'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
@@ -974,10 +974,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Baseline',
     question: 'Define "Scope Baseline".',
     options: [
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the basis for measuring scope performance.',
-      'The original project charter signed by the sponsor at project initiation.',
-      'The time-phased project budget including contingency reserves.',
-      'The initial list of stakeholder requirements gathered during interviews.',
+      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
+      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
+      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
     ],
     correctAnswer:
       'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
@@ -1009,10 +1009,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Creep',
     question: 'Define "Scope Creep".',
     options: [
-      'The tendency for project scope to keep getting bigger and bigger without formal control or corresponding adjustments to time and cost.',
-      'The formal process of obtaining customer sign-off on completed deliverables.',
-      'The decomposition of project deliverables into smaller work packages.',
-      'The deliberate reduction of project scope to meet a tight deadline.',
+      'The tendency for project scope to keep getting bigger and bigger during a project.',
+      'The activities related to satisfying the relevant quality standards for a project.',
+      'A tool used to document, monitor, and track project issues that need resolution.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
     ],
     correctAnswer:
       'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
@@ -1044,10 +1044,10 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Validation (Validate Scope)',
     question: 'Define "Scope Validation (Validate Scope)".',
     options: [
-      'The process of formalizing acceptance of the completed project deliverables, often achieved by customer inspection and sign-off.',
-      'The process of managing changes to the project scope throughout the project life cycle.',
-      'The process of subdividing major deliverables into smaller components.',
-      'The process of measuring defect rates using control charts.',
+      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
+      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
     ],
     correctAnswer:
       'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',

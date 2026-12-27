@@ -42,10 +42,10 @@ export const T4_QUESTIONS: Question[] = [
     question:
       'Which statement best distinguishes Quality Assurance (Manage Quality) from Quality Control (Control Quality)?',
     options: [
-      'Quality Assurance focuses on processes and satisfying relevant quality standards; Quality Control monitors specific project results/deliverables to verify correctness.',
-      'Quality Assurance tests final code for bugs; Quality Control writes the project charter.',
-      'Quality Assurance occurs only at project closing; Quality Control occurs only during initiation.',
-      'Quality Assurance prefers inspection over prevention; Quality Control prefers prevention over inspection.',
+      'Quality Assurance focuses on processes and standards; Quality Control inspects specific results.',
+      'Quality Assurance tests finished software modules for defects; Quality Control drafts the quality policy and charter.',
+      'Quality Assurance is performed strictly during project closing; Quality Control is performed strictly during initiation.',
+      'Quality Assurance relies primarily on end-of-project inspection; Quality Control relies exclusively on statistical sampling.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -71,10 +71,10 @@ export const T4_QUESTIONS: Question[] = [
     question:
       'On a Quality Control Chart, what does the Seven-Run Rule indicate?',
     options: [
-      'If seven consecutive data points are all below the mean, all above the mean, or all increasing/decreasing, the process needs to be examined for nonrandom problems.',
-      'A process is only out of control when seven points fall outside the upper control limit.',
-      'Seven quality audits must be conducted before project closure.',
-      'Statistical sampling requires testing exactly seven units per batch.',
+      'Seven consecutive points on one side of the mean or trending up/down signal a nonrandom problem.',
+      'A process is considered out of control only after seven consecutive points fall outside the upper control limit.',
+      'At least seven scheduled quality audits must be completed before control charts can validate deliverable acceptance.',
+      'Statistical sampling requires inspecting seven consecutive production batches before adjusting any process parameters.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -705,10 +705,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality',
     question: 'Define "Quality" in project management.',
     options: [
-      'The degree to which a set of inherent characteristics fulfills requirements (also defined as conformance to requirements and fitness for use).',
-      'The total budget required to test and repair software defects.',
-      'The ability of a team to complete a project ahead of schedule.',
-      'A five-level framework for assessing software process maturity.',
+      'The degree to which a set of inherent characteristics fulfills requirements.',
+      'The processes involved in defining and controlling what is or is not included in a project.',
+      'The amount of individual resources an existing schedule requires during specific time periods.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
     ],
     correctAnswer:
       'The degree to which a set of inherent characteristics fulfills requirements (including conformance to requirements and fitness for use).',
@@ -740,10 +740,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality Assurance',
     question: 'Define "Quality Assurance".',
     options: [
-      'The activities related to satisfying the relevant quality standards for a project (part of Managing Quality).',
-      'Monitoring specific project deliverables to check whether they contain defects.',
-      'Measuring the financial cost of repairing defects after customer delivery.',
-      'Selecting a random subset of products for physical inspection.',
+      'The activities related to satisfying the relevant quality standards for a project.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
+      'The degree to which a set of inherent characteristics fulfills requirements.',
     ],
     correctAnswer:
       'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
@@ -775,10 +775,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Cost of Quality',
     question: 'Define "Cost of Quality".',
     options: [
-      'The cost of conformance plus the cost of nonconformance (covering prevention, appraisal, internal failure, external failure, and measurement/test equipment costs).',
-      'Only the expenses spent on fixing bugs reported by external customers.',
-      'The total salary paid to the quality assurance department.',
-      'The difference between planned budget and actual project cost.',
+      'The cost of conformance plus the cost of nonconformance.',
+      'A framework for describing the phases of developing information systems.',
+      'A description of the work required for a procurement.',
+      'The degree to which a set of inherent characteristics fulfills requirements.',
     ],
     correctAnswer:
       'The cost of conformance (delivering products that meet requirements and fitness for use) plus the cost of nonconformance (taking responsibility for failures or not meeting quality expectations).',
@@ -810,10 +810,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'CMMI (Capability Maturity Model Integration)',
     question: 'Define "CMMI (Capability Maturity Model Integration)".',
     options: [
-      'A process improvement approach that provides organizations with the essential elements of effective processes across five levels: Initial, Managed, Defined, Quantitatively Managed, and Optimizing.',
-      'A six-sigma statistical formula for computing process standard deviation.',
-      'A project management methodology developed by the U.K. government.',
-      'A visual workflow tool using cards and columns.',
+      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels.',
+      'The degree to which a set of inherent characteristics fulfills requirements (including conformance to requirements and fitness for use).',
+      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
+      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
     ],
     correctAnswer:
       'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
@@ -846,10 +846,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Six Sigma',
     question: 'Define "Six Sigma".',
     options: [
-      'A comprehensive, flexible, customer-focused system and operating philosophy for improving business processes by reducing variation, targeting no more than 3.4 defects per million opportunities (using DMAIC).',
-      'A six-step software testing lifecycle performed before user acceptance.',
-      'A quality award given annually by the U.S. President.',
-      'A project scheduling method based on six critical chain buffers.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
+      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
+      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
     ],
     correctAnswer:
       'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
@@ -881,10 +881,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Control Chart',
     question: 'Define "Control Chart".',
     options: [
-      'A graphic display of data that illustrates the results of a process over time, allowing you to determine whether a process is in control or out of control.',
-      'A bar graph ordered by frequency of occurrence to identify vital few problems.',
-      'A diagram showing logical dependencies between project activities.',
-      'A table tracking requirements from inception to delivery.',
+      'A graphic display of data that illustrates the results of a process over time to determine whether the process is in control or out of control.',
+      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
+      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
+      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels.',
     ],
     correctAnswer:
       'A graphic display of data that illustrates the results of a process over time to determine whether the process is in control or out of control.',
@@ -915,10 +915,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Pareto Chart',
     question: 'Define "Pareto Chart".',
     options: [
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few problem areas (80-20 rule).',
-      'A diagram showing correlation between two variables.',
-      'A structured review of quality management activities to capture lessons learned.',
-      'A chart comparing planned and actual project schedule bars.',
+      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
+      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
+      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
+      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability, Consultation (who provides needed info), and Informed.',
     ],
     correctAnswer:
       'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
@@ -949,10 +949,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Statistical Sampling',
     question: 'Define "Statistical Sampling".',
     options: [
-      'Choosing part of a population of interest for inspection when it is impractical or impossible to study every member of the population.',
-      'Testing every single line of code manually before product release.',
-      'Estimating project costs using historical analogies.',
-      'Conducting anonymous rounds of expert surveys.',
+      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
+      'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
     ],
     correctAnswer:
       'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
@@ -983,10 +983,10 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality Audit',
     question: 'Define "Quality Audit".',
     options: [
-      'A structured review of specific quality management activities that helps identify lessons learned to improve performance on current or future projects.',
-      'A final inspection of software code performed by end users.',
-      'A financial review of contractor invoices before closing a procurement.',
-      'A checklist used to tally daily customer complaints.',
+      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
+      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
     ],
     correctAnswer:
       'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',

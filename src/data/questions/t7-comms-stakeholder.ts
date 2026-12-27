@@ -71,10 +71,10 @@ export const T7_QUESTIONS: Question[] = [
     question:
       'What is the difference between a Progress Report and a Status Report according to Lecture 8?',
     options: [
-      'Progress reports describe what the project team has accomplished during a certain time period; status reports describe where the project stands at a specific point in time.',
-      'Status reports predict future project costs; progress reports list stakeholder contact details.',
-      'Progress reports are informal oral updates; status reports are always legal contracts.',
-      'Status reports describe accomplishments over a period; progress reports describe where the project stands at a single point in time.',
+      'Progress reports cover accomplishments over a period; status reports show standing at one point in time.',
+      'Status reports forecast future project cost and schedule trends; progress reports list stakeholder contact details.',
+      'Progress reports are informal oral team stand-ups; status reports are legally binding vendor contract updates.',
+      'Status reports summarize accomplishments over a completed period; progress reports show standing at a single point in time.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -100,10 +100,10 @@ export const T7_QUESTIONS: Question[] = [
     question:
       'Conceptually, why does adding more people to a project team dramatically increase communication complexity?',
     options: [
-      'Because the number of communication channels grows quadratically with team size according to n(n - 1) / 2',
-      'Because each new team member adds only one single communication channel',
-      'Because pull communication becomes impossible with more than five people',
-      'Because project managers spend less than 10% of their time communicating',
+      'Communication channels grow quadratically according to n(n - 1) / 2',
+      'Each newly added team member adds only one single direct communication channel',
+      'Pull communication tools like intranets stop working effectively with more than five people',
+      'Project managers typically spend less than 10% of their weekly schedule communicating with stakeholders',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -187,10 +187,10 @@ export const T7_QUESTIONS: Question[] = [
     question:
       'Why should the Stakeholder Management Plan (and sensitive power/resistance ratings) NOT be part of the official project documents freely distributed to everyone?',
     options: [
-      'Because it often contains sensitive political information (such as who resists the project or how much power they hold)',
-      'Because PMI forbids writing anything down about stakeholders',
-      'Because stakeholders are only identified during project closing',
-      'Because only external suppliers are allowed to read it',
+      'It often contains politically sensitive ratings of stakeholder power and resistance',
+      'PMI strictly prohibits documenting any stakeholder engagement strategies in written form',
+      'Stakeholders are only analyzed after project closing when preparing the lessons-learned archive',
+      'Only external vendors and purchasing officers are legally authorized to read stakeholder plans',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -245,10 +245,10 @@ export const T7_QUESTIONS: Question[] = [
     question:
       'According to Lecture 8, what should a project manager do FIRST before scheduling a project meeting?',
     options: [
-      'Determine if the meeting can be avoided—do not hold a meeting if there is a better way to achieve the objective',
-      'Invite every single stakeholder in the organization to maximize transparency',
-      'Skip preparing an agenda so the conversation flows spontaneously',
-      'Send out meeting minutes before deciding the purpose',
+      'Determine whether the meeting can be avoided altogether',
+      'Invite every internal and external stakeholder in the organization to maximize visibility',
+      'Skip creating a formal agenda beforehand so participants can brainstorm spontaneously',
+      'Distribute completed meeting minutes and action items before defining the meeting purpose',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -274,10 +274,10 @@ export const T7_QUESTIONS: Question[] = [
     question:
       'What should a project manager do when a key sponsor makes an unreasonable request (such as an impossible deadline), according to Lecture 11 ("What Went Right?")?',
     options: [
-      'Explain what is wrong with the request using factual data and present a realistic alternative way to solve the problem',
-      'Simply say "No" immediately without explanation',
-      'Agree silently and hope the team works overtime to make it happen',
-      'Ignore the sponsor and escalate directly to external customers',
+      'Explain the issue with factual data and propose a realistic alternative',
+      'Refuse the request immediately with a firm \'No\' without providing technical details',
+      'Accept the impossible deadline silently and rely on unpaid team overtime to catch up',
+      'Bypass the project sponsor and escalate the disagreement directly to external end users',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -597,10 +597,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Stakeholder',
     question: 'Define "Stakeholder".',
     options: [
-      'People (internal or external) involved in or affected by project activities, including sponsors, team members, customers, users, suppliers, and even opponents.',
-      'Only the senior executives who fund the project budget.',
-      'External vendors who bid on a Request for Proposal (RFP).',
-      'Members of the Change Control Board (CCB).',
+      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
+      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
+      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
     ],
     correctAnswer:
       'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
@@ -632,10 +632,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Stakeholder Register',
     question: 'Define "Stakeholder Register".',
     options: [
-      'A document (main output of Identify Stakeholders) that records basic information on identified stakeholders—identification info, assessment info, and classification—without sensitive political details.',
-      'A confidential plan detailing political strategies to overcome resistant stakeholders.',
-      'A matrix mapping tasks to R, A, C, and I roles.',
-      'A log of unresolved technical issues and due dates.',
+      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
+      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
+      'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
     ],
     correctAnswer:
       'A document (main output of Identify Stakeholders) recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
@@ -666,10 +666,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Power/Interest Grid',
     question: 'Define "Power/Interest Grid".',
     options: [
-      'A stakeholder classification model that groups stakeholders based on their level of authority (power) and level of concern (interest) for project outcomes into four strategies: Monitor, Keep Informed, Keep Satisfied, and Manage Closely.',
-      'A matrix scoring project risks by probability and impact.',
-      'A weighted scoring table used for selecting projects.',
-      'A diagram comparing planned and actual milestone dates.',
+      'A classification model that groups stakeholders by their level of authority (power) and level of concern (interest) for project outcomes: Low/Low = Monitor, Low/High = Keep Informed, High/Low = Keep Satisfied, High/High = Manage Closely.',
+      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
+      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
     ],
     correctAnswer:
       'A classification model that groups stakeholders by their level of authority (power) and level of concern (interest) for project outcomes: Low/Low = Monitor, Low/High = Keep Informed, High/Low = Keep Satisfied, High/High = Manage Closely.',
@@ -700,10 +700,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Issue Log',
     question: 'Define "Issue Log".',
     options: [
-      'A tool used to document, monitor, and track project issues that need resolution, often sorted by priority.',
-      'A list of potential future uncertainties that might affect the project.',
-      'A record of approved changes to the scope baseline.',
-      'A summary of lessons learned written at project closure.',
+      'A tool used to document, monitor, and track project issues that need resolution.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
+      'The tendency for project scope to keep getting bigger and bigger during a project.',
     ],
     correctAnswer:
       'A tool used to document, monitor, and track project issues that need resolution (preventing unresolved issues from causing stakeholder conflict).',
@@ -734,10 +734,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Status Report vs. Progress Report',
     question: 'Define "Status Report" and "Progress Report".',
     options: [
-      'Status reports describe where the project stands at a specific point in time (scope, time, cost); progress reports describe what the project team has accomplished during a certain time period.',
-      'Status reports predict future project costs; progress reports describe where the project stands today.',
-      'Status reports are for external clients only; progress reports are for internal developers only.',
-      'Both terms refer strictly to financial balance sheets.',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'A document (main output of Identify Stakeholders) recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
     ],
     correctAnswer:
       'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
@@ -768,10 +768,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Expectations Management Matrix',
     question: 'Define "Expectations Management Matrix".',
     options: [
-      'A tool that lists measures of project success along with priorities, expectations, and guidelines related to each measure to help manage key stakeholders.',
-      'A chart comparing expected monetary values of competing projects.',
-      'A table mapping WBS deliverables to RACI roles.',
-      'A matrix plotting risk probability against risk impact.',
+      'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
+      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
     ],
     correctAnswer:
       'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
@@ -802,10 +802,10 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Lessons-Learned Report',
     question: 'Define "Lessons-Learned Report".',
     options: [
-      'A reflective statement documenting important information learned from working on a project so that future projects can run more smoothly.',
-      'A formal contract addendum approving additional vendor fees.',
-      'A daily stand-up summary of remaining sprint hours.',
-      'A list of mandatory software requirements.',
+      'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',
+      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
+      'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
+      'A tool used to document, monitor, and track project issues that need resolution (preventing unresolved issues from causing stakeholder conflict).',
     ],
     correctAnswer:
       'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',

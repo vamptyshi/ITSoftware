@@ -132,10 +132,10 @@ export const T2_QUESTIONS: Question[] = [
     question:
       'In which type of organizational structure does the project manager have the MOST authority?',
     options: [
-      'Pure project-oriented (projectized) organizational structure',
-      'Pure functional organizational structure',
-      'Weak matrix organizational structure',
-      'Balanced matrix organizational structure',
+      'Pure projectized organizational structure',
+      'Pure functional departmental organizational structure',
+      'Weak matrix cross-functional organizational structure',
+      'Balanced matrix dual-reporting organizational structure',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -191,9 +191,9 @@ export const T2_QUESTIONS: Question[] = [
       'Management reviews held after each project phase to determine whether a project should be continued, redirected, or terminated are also called:',
     options: [
       'Phase exits, phase gate reviews, or kill points',
-      'Lessons-learned sessions',
-      'Sprint retrospectives',
-      'Bidders’ conferences',
+      'Lessons-learned sessions and post-mortem archive reviews',
+      'Sprint retrospectives and velocity calibration reviews',
+      'Bidders’ conferences and supplier proposal evaluations',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -335,10 +335,10 @@ export const T2_QUESTIONS: Question[] = [
     question:
       'In financial project selection, what is the Internal Rate of Return (IRR)?',
     options: [
-      'The discount rate that results in a Net Present Value (NPV) of zero for the project',
-      'The minimum acceptable rate of return set by the organization',
-      'The amount of time required to recoup the total dollars invested',
-      'The ratio of profits to total revenues',
+      'The discount rate that yields an NPV of zero for the project',
+      'The minimum acceptable rate of return required by top management for investments',
+      'The total elapsed time required to recoup all initial and continuing cash outflows',
+      'The ratio of net discounted project profits divided by total expected revenues',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -422,10 +422,10 @@ export const T2_QUESTIONS: Question[] = [
     question:
       'Which two factors are used to decide which product development life cycle (e.g., Predictive vs. Adaptive) to select for a project?',
     options: [
-      'The degree of change in requirements and the frequency of delivery of useful results',
-      'The size of the budget and the number of project managers',
-      'The number of stakeholders and the programming language used',
-      'The organizational structure and the contract type',
+      'Degree of requirement change and frequency of delivery',
+      'Total approved project budget and the number of full-time project managers',
+      'Number of external project stakeholders and the primary programming language used',
+      'Current organizational reporting structure and the selected procurement contract type',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -908,9 +908,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Project".',
     options: [
       'A temporary endeavor undertaken to create a unique product, service, or result.',
-      'The ongoing production of standardized goods and services to sustain a business.',
-      'A group of unrelated investments managed to maximize shareholder dividends.',
-      'A formal document authorizing the project manager to spend organizational funds.',
+      'The amount of individual resources an existing schedule requires during specific time periods.',
+      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
+      'A framework for describing the phases of developing information systems.',
     ],
     correctAnswer:
       'A temporary endeavor undertaken to create a unique product, service, or result.',
@@ -942,9 +942,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Project Management".',
     options: [
       'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
-      'The process of hiring and training functional employees for ongoing operations.',
-      'A holistic and analytical approach to solving complex systems problems.',
-      'A network diagramming technique used to predict total project duration.',
+      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
+      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
     ],
     correctAnswer:
       'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
@@ -978,9 +978,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Systems Approach".',
     options: [
       'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
-      'A linear software development model consisting of analysis, design, coding, testing, and support.',
-      'A diagramming method that uses boxes to represent project activities.',
-      'A quality improvement framework targeting no more than 3.4 defects per million opportunities.',
+      'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
+      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
+      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
     ],
     correctAnswer:
       'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
@@ -1014,10 +1014,10 @@ export const T2_QUESTIONS: Question[] = [
     term: 'PMI Talent Triangle',
     question: 'Define "PMI Talent Triangle".',
     options: [
-      'A framework developed by PMI emphasizing three skill sets project managers must continuously develop: technical PM, strategic and business management, and leadership.',
-      'The balance among scope, time, and cost constraints on every project.',
-      'A three-sphere model consisting of business, organization, and technology.',
-      'A set of three quality processes: plan, manage, and control quality.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
     ],
     correctAnswer:
       'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
@@ -1050,10 +1050,10 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Systems Development Life Cycle (SDLC)',
     question: 'Define "Systems Development Life Cycle (SDLC)".',
     options: [
-      'A framework for describing the phases involved in developing information systems, such as waterfall, spiral, prototyping, and RAD models.',
-      'A collection of project management process groups from initiating to closing.',
-      'A set of shared assumptions, values, and behaviors in an organization.',
-      'A formal group responsible for approving or rejecting change requests.',
+      'A framework for describing the phases of developing information systems.',
+      'A time-phased budget that project managers use to measure and monitor cost performance.',
+      'A product produced as part of a project, which can be product-related or process-related.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
     ],
     correctAnswer:
       'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
@@ -1086,10 +1086,10 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Waterfall Model',
     question: 'Define "Waterfall Model".',
     options: [
-      'An SDLC model with well-defined, linear stages of systems analysis, design, construction, testing, and support.',
-      'An adaptive life cycle where requirements evolve through short sprints and continuous collaboration.',
-      'A risk-driven iterative model that spirals outward through repeated prototypes.',
-      'A tool for visualizing workflow across to-do, in-progress, and done columns.',
+      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
+      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
+      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
+      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
     ],
     correctAnswer:
       'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
@@ -1121,10 +1121,10 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Project Charter',
     question: 'Define "Project Charter".',
     options: [
-      'A document that formally recognizes the existence of a project, provides direction on its objectives and management, and authorizes the project manager to use organizational resources.',
-      'A detailed document coordinating all subsidiary planning documents to guide execution and control.',
-      'A list of team values, communication rules, and conflict resolution guidelines.',
-      'A legally binding agreement between a buyer and an external seller.',
+      'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
+      'The cost of conformance (delivering products that meet requirements and fitness for use) plus the cost of nonconformance (taking responsibility for failures or not meeting quality expectations).',
     ],
     correctAnswer:
       'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
@@ -1158,9 +1158,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Project Management Plan".',
     options: [
       'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
-      'A short initiation document signed by sponsors to authorize a project.',
-      'A table tracking individual requirements from origin to completion.',
-      'A bar chart displaying activity start and finish dates in calendar form.',
+      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
     ],
     correctAnswer:
       'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
@@ -1193,9 +1193,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Program" in project management.',
     options: [
       'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
-      'A collection of unrelated projects and programs grouped as strategic investments.',
-      'A single temporary endeavor undertaken to create a unique software product.',
-      'An organizational unit responsible for standardizing PM templates.',
+      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
     ],
     correctAnswer:
       'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
@@ -1228,9 +1228,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Change Control Board (CCB)".',
     options: [
       'A formal group of people responsible for approving or rejecting changes on a project.',
-      'A technical team responsible for coding and unit testing software modules.',
-      'A matrix mapping project tasks to responsible organizational units.',
-      'An external panel of experts surveyed anonymously using the Delphi technique.',
+      'All the work involved in creating the products of the project and the processes used to create them.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
+      'A framework for describing the phases of developing information systems.',
     ],
     correctAnswer:
       'A formal group of people responsible for approving or rejecting changes on a project.',
@@ -1262,9 +1262,9 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Organizational Culture".',
     options: [
       'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
-      'The formal reporting hierarchy dividing employees into functional departments.',
-      'A strategic system aligning daily work with corporate vision and targets.',
-      'A framework integrating portfolio, program, and project management.',
+      'A network diagramming technique used to predict total project duration by determining the critical path.',
+      'All the work involved in creating the products of the project and the processes used to create them.',
+      'A formal group of people responsible for approving or rejecting changes on a project.',
     ],
     correctAnswer:
       'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',

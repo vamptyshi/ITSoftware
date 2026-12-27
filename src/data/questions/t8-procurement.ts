@@ -71,10 +71,10 @@ export const T8_QUESTIONS: Question[] = [
     question:
       'Why is a Cost Plus Percentage of Costs (CPPC) contract considered the LEAST desirable contract type for the buyer?',
     options: [
-      'Because the supplier has no incentive to save costs—in fact, increasing costs automatically increases the supplier’s profit, so all risk is borne by the buyer',
-      'Because the supplier must pay the ceiling price if costs exceed target',
-      'Because the buyer cannot terminate the contract under any circumstances',
-      'Because CPPC contracts only allow volume discounts',
+      'Higher costs automatically increase the seller’s profit, putting all risk on the buyer',
+      'The seller must absorb every dollar above the ceiling price once costs pass the target',
+      'The buyer is legally prohibited from adding a termination clause or auditing seller invoices',
+      'CPPC contracts restrict volume discounts and cannot be combined with fixed-price items',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -100,10 +100,10 @@ export const T8_QUESTIONS: Question[] = [
     question:
       'In a Fixed-Price Incentive Fee (FPIF) contract, what does the Point of Total Assumption (PTA) represent conceptually?',
     options: [
-      'The cost point at which the contractor (seller) assumes total responsibility for every additional dollar of cost overrun, because the buyer’s payment hits the ceiling price',
-      'The break-even month when making software internally becomes cheaper than buying it',
-      'The lowest bid submitted during a Request for Quote (RFQ)',
-      'The subjective award fee paid at the buyer’s discretion',
+      'The cost where the seller assumes 100% of additional overruns (buyer hits ceiling price)',
+      'The exact break-even month when building software internally becomes cheaper than outsourcing',
+      'The lowest responsive price quote received during a competitive Request for Quote (RFQ)',
+      'The maximum subjective award fee paid at the buyer’s sole discretion without appeal',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -216,10 +216,10 @@ export const T8_QUESTIONS: Question[] = [
     question:
       'In Control Procurements, if a buyer and seller cannot resolve a contract dispute through negotiated settlement, what is the recommended next step BEFORE resorting to court litigation?',
     options: [
-      'Alternate dispute resolution (ADR) such as mediation or arbitration',
-      'Issuing a new Request for Information (RFI)',
-      'Conducting a bidders’ conference',
-      'Switching immediately to a CPPC contract',
+      'Alternate dispute resolution (mediation or arbitration)',
+      'Issuing a new Request for Information (RFI) to other sellers',
+      'Holding a bidders’ conference to clarify original contract terms',
+      'Converting the agreement immediately into a cost-plus-percentage contract',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -474,10 +474,10 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Procurement',
     question: 'Define "Procurement" (Project Procurement Management).',
     options: [
-      'Acquiring goods and services for a project from an outside source (external to the performing organization).',
-      'Recruiting internal employees from functional departments.',
-      'Defining and controlling what work is included in a project.',
-      'Measuring project cost performance against the cost baseline.',
+      'Acquiring goods and services for a project from an outside source.',
+      'The tendency for project scope to keep getting bigger and bigger during a project.',
+      'A framework for describing the phases of developing information systems.',
+      'The degree to which a set of inherent characteristics fulfills requirements.',
     ],
     correctAnswer:
       'Acquiring goods and services for a project from an outside source (suppliers, sellers, vendors, or contractors outside the performing organization).',
@@ -508,10 +508,10 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Statement of Work (SOW)',
     question: 'Define "Statement of Work (SOW)" (and Contract SOW).',
     options: [
-      'A description of the work required for a procurement, detailed enough for prospective suppliers to determine if they can provide the required goods/services and calculate an appropriate price.',
-      'A formal authorization document signed by the sponsor to start a project.',
-      'A list of prioritized user stories in Scrum.',
-      'A chart displaying activity dependencies and slack.',
+      'A description of the work required for a procurement.',
+      'Acquiring goods and services for a project from an outside source.',
+      'The cost of conformance plus the cost of nonconformance.',
+      'A framework for describing the phases of developing information systems.',
     ],
     correctAnswer:
       'A description of the work required for a procurement (a type of scope statement detailed enough for prospective suppliers to determine whether they can deliver the goods/services and set a price).',
@@ -542,10 +542,10 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Point of Total Assumption (PTA)',
     question: 'Define "Point of Total Assumption (PTA)".',
     options: [
-      'In an FPIF contract, the cost at which the contractor assumes total responsibility for each additional dollar of contract cost overrun (buyer pays ceiling price above PTA).',
-      'The total project budget including management reserves.',
-      'The break-even point where revenues equal fixed plus variable costs.',
-      'The point in time when payback period is achieved.',
+      'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
+      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
     ],
     correctAnswer:
       'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
@@ -576,10 +576,10 @@ export const T8_QUESTIONS: Question[] = [
     term: 'RFP vs. RFQ vs. RFI',
     question: 'Define "RFP", "RFQ", and "RFI".',
     options: [
-      'RFP solicits proposals when different approaches exist; RFQ solicits price quotes/bids for clearly defined standard items; RFI is issued before RFP/RFQ to gather information on goods/services.',
-      'RFP is for standard items; RFQ is for complex proposals; RFI is issued after contract closure.',
-      'All three are identical legal contracts signed with vendors.',
-      'RFP, RFQ, and RFI are internal quality inspection checklists.',
+      'RFP (Request for Proposal) solicits proposals when there are different approaches to meet buyer needs; RFQ (Request for Quote) solicits price bids for standard clearly defined items; RFI (Request for Information) is used beforehand to gather market information.',
+      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns (included in the cost baseline), while management reserves cover unknown unknowns (not included in the cost baseline).',
+      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
+      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
     ],
     correctAnswer:
       'RFP (Request for Proposal) solicits proposals when there are different approaches to meet buyer needs; RFQ (Request for Quote) solicits price bids for standard clearly defined items; RFI (Request for Information) is used beforehand to gather market information.',
@@ -612,9 +612,9 @@ export const T8_QUESTIONS: Question[] = [
     question: 'Define "Bidders’ Conference".',
     options: [
       'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
-      'A meeting held after contract signing to celebrate project kickoff.',
-      'A mediation session to settle a contract dispute.',
-      'A sprint review where developers demo software to the product owner.',
+      'A description of the work required for a procurement (a type of scope statement detailed enough for prospective suppliers to determine whether they can deliver the goods/services and set a price).',
+      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
+      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
     ],
     correctAnswer:
       'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
@@ -645,10 +645,10 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Constructive Change Order',
     question: 'Define "Constructive Change Order".',
     options: [
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same legal effect as a written change order.',
-      'A formally approved modification signed by the Change Control Board.',
-      'A contract clause allowing termination with one-week notice.',
-      'A formal audit reviewing lessons learned in procurement.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'Acquiring goods and services for a project from an outside source (suppliers, sellers, vendors, or contractors outside the performing organization).',
+      'A Scrum artifact that graphically displays the cumulative work remaining in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
     ],
     correctAnswer:
       'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',

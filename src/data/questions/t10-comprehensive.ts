@@ -159,10 +159,10 @@ export const T10_QUESTIONS: Question[] = [
     question:
       'Which statement correctly distinguishes Project Charter, Team Charter, and Scope Baseline?',
     options: [
-      'Project Charter authorizes the project (Integration); Team Charter sets team working rules (Resource); Scope Baseline = Scope Statement + WBS + WBS Dictionary (Scope).',
-      'Project Charter sets team rules; Team Charter authorizes the budget; Scope Baseline is created in Initiating.',
-      'All three documents are outputs of the Initiating process group.',
-      'Team Charter replaces the Project Charter in Agile Scrum projects.',
+      'Project Charter authorizes project; Team Charter sets team rules; Scope Baseline = Statement + WBS + Dictionary.',
+      'Project Charter sets daily team working agreements; Team Charter authorizes funds; Scope Baseline is created in Initiating.',
+      'All three documents are mandatory outputs of the Initiating process group reviewed during the project kick-off meeting.',
+      'Team Charter completely replaces both the Project Charter and Scope Baseline whenever an organization uses Agile Scrum.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -188,10 +188,10 @@ export const T10_QUESTIONS: Question[] = [
     question:
       'Which statement correctly contrasts Crashing, Fast Tracking, and Resource Leveling?',
     options: [
-      'Crashing adds resources (increases cost) to compress schedule; Fast Tracking overlaps tasks (increases risk/rework); Resource Leveling delays tasks to resolve resource overallocation (often lengthens schedule).',
-      'Crashing overlaps tasks; Fast Tracking adds resources; Resource Leveling always shortens the critical path.',
-      'All three techniques are designed solely to reduce project cost.',
-      'Resource Leveling increases multitasking to finish tasks faster.',
+      'Crashing adds resources (+cost); Fast Tracking overlaps tasks (+risk/rework); Leveling delays tasks to smooth resources.',
+      'Crashing overlaps sequential tasks (+risk); Fast Tracking adds resources (+cost); Leveling always shortens the critical path.',
+      'All three scheduling techniques are designed strictly to reduce total project cost without affecting task durations or risk.',
+      'Resource Leveling increases team multitasking across parallel tasks so that overallocated resources finish earlier than planned.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -217,10 +217,10 @@ export const T10_QUESTIONS: Question[] = [
     question:
       'In a university IT project, users were excluded from requirements meetings, the PM accepted three new features by phone after design approval, and the project is now 6 weeks late. Which TWO core problems best diagnose this case?',
     options: [
-      'Lack of user involvement and uncontrolled scope creep / absence of formal integrated change control',
-      'Excessive use of Six Sigma DMAIC and over-detailed WBS dictionaries',
-      'Too many bidders’ conferences and a Firm-Fixed-Price contract',
-      'Applying Tuckman’s norming stage too early',
+      'Lack of user involvement, scope creep, and no formal change control',
+      'Excessive use of Six Sigma DMAIC metrics and overly detailed WBS dictionaries',
+      'Holding too many bidders’ conferences before awarding a Firm-Fixed-Price contract',
+      'Transitioning the development team into Tuckman’s norming stage too early in the project',
     ],
     correctAnswer: 0,
     explanationEs:

@@ -101,10 +101,10 @@ export const T9_QUESTIONS: Question[] = [
     question:
       'What is the key difference between a Sprint Review and a Sprint Retrospective?',
     options: [
-      'Sprint Review demonstrates completed product increments to the product owner (M&C); Sprint Retrospective reflects on how to improve the product and process for future sprints (Closing).',
-      'Sprint Review plans the tasks for the next day; Sprint Retrospective selects items from the product backlog.',
-      'Sprint Review focuses on process improvement; Sprint Retrospective demonstrates working software to customers.',
-      'Both ceremonies are held every morning for 15 minutes.',
+      'Sprint Review demos completed work to the PO (M&C); Retrospective improves product and process (Closing).',
+      'Sprint Review plans daily developer tasks each morning; Sprint Retrospective selects backlog items for the sprint.',
+      'Sprint Review focuses solely on internal process reflection; Sprint Retrospective demos working code to stakeholders.',
+      'Sprint Review and Sprint Retrospective are both 15-minute daily stand-up meetings facilitated by the Product Owner.',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -130,10 +130,10 @@ export const T9_QUESTIONS: Question[] = [
     question:
       'According to Table 3-18 in Lecture 2, which Scrum activity maps to the CLOSING process group?',
     options: [
-      'Reflecting on how to improve the product and process during the Sprint Retrospective meeting',
-      'Demonstrating the completed product during the Sprint Review meeting',
-      'Updating the burndown chart',
-      'Creating the product backlog and sprint backlog',
+      'Reflecting on product and process improvements in Sprint Retrospective',
+      'Demonstrating the completed product increment during the Sprint Review meeting',
+      'Creating and updating the sprint burndown chart on a day-by-day basis',
+      'Creating the prioritized product backlog, sprint backlog, and release backlog',
     ],
     correctAnswer: 0,
     explanationEs:
@@ -448,10 +448,10 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Scrum',
     question: 'Define "Scrum".',
     options: [
-      'The leading agile development method for completing projects with a complex, innovative scope of work, organized around short sprints, three roles (PO, ScrumMaster, Dev Team), three artifacts, and four ceremonies.',
-      'A linear waterfall framework requiring complete upfront specifications.',
-      'A quantitative risk simulation method using three-point estimates.',
-      'A procurement strategy for awarding fixed-price contracts.',
+      'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
+      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
+      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
     ],
     correctAnswer:
       'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
@@ -484,10 +484,10 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Product Backlog',
     question: 'Define "Product Backlog".',
     options: [
-      'A list of project features/requirements prioritized by business value, managed by the Product Owner.',
-      'The subset of tasks selected for the current sprint only.',
-      'A chart showing remaining sprint hours day by day.',
-      'A log of unresolved stakeholder issues.',
+      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
+      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
+      'A column chart showing the number of human or physical resources assigned to a project over time.',
     ],
     correctAnswer:
       'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
@@ -518,10 +518,10 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Sprint Backlog',
     question: 'Define "Sprint Backlog".',
     options: [
-      'The highest-priority items selected from the product backlog to be completed within a specific sprint.',
-      'The entire prioritized list of all features for the whole product.',
-      'A graphical chart plotting remaining work per day.',
-      'A formal sign-off document signed at project closure.',
+      'The highest-priority items from the product backlog selected to be completed within a single sprint.',
+      'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
+      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
+      'All the work involved in creating the products of the project and the processes used to create them.',
     ],
     correctAnswer:
       'The highest-priority items from the product backlog selected to be completed within a single sprint.',
@@ -552,10 +552,10 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Burndown Chart',
     question: 'Define "Burndown Chart".',
     options: [
-      'A Scrum artifact that graphically shows the cumulative work remaining (in hours or points) in a sprint on a day-by-day basis against an idealized burndown line.',
-      'A bar chart displaying planned and actual project schedule dates.',
-      'A histogram showing human resource overallocation over months.',
-      'A chart plotting quality defects against upper and lower control limits.',
+      'A Scrum artifact that graphically displays the cumulative work remaining in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
+      'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',
     ],
     correctAnswer:
       'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
@@ -586,10 +586,10 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Adaptive (Agile) Life Cycle',
     question: 'Define "Adaptive (Agile) Life Cycle".',
     options: [
-      'A change-driven product life cycle where stakeholders define and approve detailed scope before the start of each iteration, producing a usable product at the end of each iteration.',
-      'A life cycle where scope, schedule, and cost are fixed upfront and changes are strictly minimized.',
-      'A linear sequence of analysis, design, coding, and testing with a single final delivery.',
-      'A financial model for evaluating project payback periods.',
+      'Also called agile or change-driven: a product life cycle where stakeholders define and approve detailed scope before the start of each iteration, producing a usable product at the end of each iteration.',
+      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
     ],
     correctAnswer:
       'Also called agile or change-driven: a product life cycle where stakeholders define and approve detailed scope before the start of each iteration, producing a usable product at the end of each iteration.',
