@@ -76,6 +76,7 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({ config, onExit
   const [showExitConfirm, setShowExitConfirm] = useState(false);
   const [finished, setFinished] = useState(false);
   const questionStartRef = useRef<number>(Date.now());
+  const blankInputRefs = useRef<(HTMLInputElement | null)[]>([]);
 
   const currentId = queue[currentIndex];
   const question: Question | undefined = currentId ? QUESTION_MAP[currentId] : undefined;
@@ -109,7 +110,13 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({ config, onExit
     setManualOverrideScore(null);
     setShowHint(false);
     questionStartRef.current = Date.now();
-  }, [currentIndex, currentId, question?.fillBlanks]);
+    blankInputRefs.current = [];
+    if (question?.type === 'definition' && effectiveDefLevel === 2) {
+      setTimeout(() => {
+        blankInputRefs.current[0]?.focus();
+      }, 0);
+    }
+  }, [currentIndex, currentId, question?.fillBlanks, question?.type, effectiveDefLevel]);
 
   // Timer
   useEffect(() => {
@@ -586,6 +593,9 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({ config, onExit
                   <span>{segment}</span>
                   {idx < arr.length - 1 && (
                     <input
+                      ref={(el) => {
+                        blankInputRefs.current[idx] = el;
+                      }}
                       type="text"
                       disabled={submitted}
                       value={blankInputs[idx] ?? ''}
@@ -593,6 +603,25 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({ config, onExit
                         const copy = [...blankInputs];
                         copy[idx] = e.target.value;
                         setBlankInputs(copy);
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === ' ') {
+                          e.preventDefault();
+                          if (idx + 1 < arr.length - 1) {
+                            blankInputRefs.current[idx + 1]?.focus();
+                          }
+                        } else if (e.key === 'Backspace' && !(blankInputs[idx] ?? '') && idx > 0) {
+                          e.preventDefault();
+                          blankInputRefs.current[idx - 1]?.focus();
+                        } else if (e.key === 'Enter') {
+                          e.preventDefault();
+                          const nextEmpty = blankInputs.findIndex((v, i) => i > idx && !v.trim());
+                          if (nextEmpty !== -1) {
+                            blankInputRefs.current[nextEmpty]?.focus();
+                          } else if (!blankInputs.every((v) => v.trim().length === 0)) {
+                            handleSubmit();
+                          }
+                        }
                       }}
                       placeholder={`blank ${idx + 1}`}
                       className={`mx-1.5 inline-block w-36 rounded-lg border px-2.5 py-1 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500 ${
@@ -608,6 +637,13 @@ export const PracticeSession: React.FC<PracticeSessionProps> = ({ config, onExit
                 </React.Fragment>
               ))}
             </div>
+            {!submitted && (
+              <p className="text-[11px] text-slate-500 dark:text-slate-400">
+                {lang === 'es'
+                  ? 'Atajo rápido: pulsa Espacio para saltar al siguiente espacio en blanco · Enter para confirmar.'
+                  : 'Quick tip: press Space to jump to the next blank · Enter to confirm.'}
+              </p>
+            )}
             {submitted && question.fillBlanks && (
               <div className="text-xs text-slate-500 dark:text-slate-400">
                 {t('expected_keywords')}{' '}

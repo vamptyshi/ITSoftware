@@ -771,8 +771,8 @@ export const T1_QUESTIONS: Question[] = [
     correctAnswer:
       'The processes involved in defining and controlling what is or is not included in a project.',
     fillBlankTemplate:
-      'Project scope management includes the processes involved in ___ and ___ what ___ or ___ included in a project.',
-    fillBlanks: ['defining', 'controlling', 'is', 'is not'],
+      'Project scope management includes the processes involved in ___ and ___ what is or is ___ included in a project.',
+    fillBlanks: ['defining', 'controlling', 'not'],
     rubric: [
       { concept: 'processes', labelEs: 'Procesos involucrados', synonyms: ['process', 'processes'], weight: 1 },
       { concept: 'defining and controlling', labelEs: 'Definir y controlar', synonyms: ['define', 'defining', 'control', 'controlling'], weight: 1.5 },
