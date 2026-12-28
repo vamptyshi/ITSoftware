@@ -57,7 +57,7 @@ const AppShell: React.FC = () => {
       <div className="flex-1 flex flex-col min-w-0">
         {/* Mobile Header */}
         {!hideSidebar && (
-          <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-white/90 dark:bg-[#0d0e16]/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
+          <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] bg-white/90 dark:bg-[#0d0e16]/90 backdrop-blur border-b border-slate-200 dark:border-slate-800">
             <button
               onClick={() => setMobileOpen(true)}
               className="rounded-lg p-2 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
@@ -72,7 +72,7 @@ const AppShell: React.FC = () => {
           </header>
         )}
 
-        <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+        <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
           {activePractice ? (
             <PracticeSession
               config={activePractice}

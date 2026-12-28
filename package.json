@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
+    "build:pages": "tsc && vite build --mode pages",
+    "build:portable": "vite build --mode portable",
     "preview": "vite preview"
   },
   "dependencies": {

@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => ({
   plugins: mode === 'portable' ? [react(), viteSingleFile()] : [react()],
   base: './',
   build: {
-    outDir: mode === 'portable' ? 'portable' : 'dist',
+    outDir: mode === 'portable' ? 'portable' : mode === 'pages' ? 'docs' : 'dist',
     emptyOutDir: true,
   },
 }));
