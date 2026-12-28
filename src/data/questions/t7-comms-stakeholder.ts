@@ -597,16 +597,16 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Stakeholder',
     question: 'Define "Stakeholder".',
     options: [
-      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
-      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
-      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'People (internal or external) involved in or affected by project activities, including opponents.',
+      'A reflective report documenting what the team learned from a project to help future projects.',
+      'A tool used to document, monitor, and track current project issues that need resolution.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
     ],
     correctAnswer:
-      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
+      'People (internal or external) involved in or affected by project activities, including opponents.',
     fillBlankTemplate:
-      'Stakeholders are the ___ involved in or ___ by project activities (internal or external, including sponsors, team, customers, users, suppliers, and ___).',
-    fillBlanks: ['people', 'affected', 'opponents'],
+      '___ involved in or ___ by project activities, including ___.',
+    fillBlanks: ['People', 'affected', 'opponents'],
     rubric: [
       { concept: 'people involved in or affected by project', labelEs: 'Personas involucradas en o afectadas por las actividades del proyecto', synonyms: ['people', 'involved', 'affected', 'project activities'], weight: 2.5 },
       { concept: 'examples (sponsor, customer, team, opponents)', labelEs: 'Ejemplos: sponsor, equipo, clientes, usuarios, proveedores, oponentes', synonyms: ['sponsor', 'team', 'customers', 'users', 'suppliers', 'opponents', 'internal', 'external'], weight: 1.5 },
@@ -632,16 +632,16 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Stakeholder Register',
     question: 'Define "Stakeholder Register".',
     options: [
-      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
-      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
-      'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
-      'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
+      'A grid grouping stakeholders by power and interest: Monitor, Keep Informed, Keep Satisfied, and Manage Closely.',
     ],
     correctAnswer:
-      'A document (main output of Identify Stakeholders) recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
     fillBlankTemplate:
-      'A stakeholder register documents basic ___ on stakeholders (identification, assessment, and ___) and should NOT include ___ information.',
-    fillBlanks: ['information', 'classification', 'sensitive'],
+      'A document listing basic stakeholder ___, assessment, and ___, without ___ data.',
+    fillBlanks: ['info', 'classification', 'sensitive'],
     rubric: [
       { concept: 'documents basic stakeholder info', labelEs: 'Documenta información básica de los stakeholders identificados', synonyms: ['document', 'basic information', 'stakeholders', 'identify'], weight: 2 },
       { concept: 'identification, assessment, classification / no sensitive info', labelEs: 'Identificación, evaluación y clasificación (sin información sensible)', synonyms: ['identification', 'assessment', 'classification', 'sensitive'], weight: 2 },
@@ -666,16 +666,16 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Power/Interest Grid',
     question: 'Define "Power/Interest Grid".',
     options: [
-      'A classification model that groups stakeholders by their level of authority (power) and level of concern (interest) for project outcomes: Low/Low = Monitor, Low/High = Keep Informed, High/Low = Keep Satisfied, High/High = Manage Closely.',
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
-      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
+      'A grid grouping stakeholders by power and interest: Monitor, Keep Informed, Keep Satisfied, and Manage Closely.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
     ],
     correctAnswer:
-      'A classification model that groups stakeholders by their level of authority (power) and level of concern (interest) for project outcomes: Low/Low = Monitor, Low/High = Keep Informed, High/Low = Keep Satisfied, High/High = Manage Closely.',
+      'A grid grouping stakeholders by power and interest: Monitor, Keep Informed, Keep Satisfied, and Manage Closely.',
     fillBlankTemplate:
-      'A power/interest grid groups stakeholders by level of ___ (power) and level of ___ (interest): Low/Low = ___, Low/High = Keep ___, High/Low = Keep ___, High/High = Manage ___.',
-    fillBlanks: ['authority', 'concern', 'Monitor', 'Informed', 'Satisfied', 'Closely'],
+      'A grid grouping stakeholders by ___ and ___: ___, Keep ___, Keep ___, Manage ___.',
+    fillBlanks: ['power', 'interest', 'Monitor', 'Informed', 'Satisfied', 'Closely'],
     rubric: [
       { concept: 'groups by authority (power) and concern (interest)', labelEs: 'Clasifica stakeholders por poder (autoridad) e interés (preocupación)', synonyms: ['power', 'authority', 'interest', 'concern', 'groups'], weight: 2 },
       { concept: 'four quadrants', labelEs: 'Cuatro cuadrantes: Monitor, Keep Informed, Keep Satisfied, Manage Closely', synonyms: ['monitor', 'keep informed', 'keep satisfied', 'manage closely'], weight: 2 },
@@ -700,15 +700,15 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Issue Log',
     question: 'Define "Issue Log".',
     options: [
-      'A tool used to document, monitor, and track project issues that need resolution.',
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
-      'A temporary endeavor undertaken to create a unique product, service, or result.',
-      'The tendency for project scope to keep getting bigger and bigger during a project.',
+      'A tool used to document, monitor, and track current project issues that need resolution.',
+      'A holistic, analytical way to solve complex problems using systems philosophy, analysis, and management.',
+      'A reflective report documenting what the team learned from a project to help future projects.',
+      'People (internal or external) involved in or affected by project activities, including opponents.',
     ],
     correctAnswer:
-      'A tool used to document, monitor, and track project issues that need resolution (preventing unresolved issues from causing stakeholder conflict).',
+      'A tool used to document, monitor, and track current project issues that need resolution.',
     fillBlankTemplate:
-      'An issue log is a tool used to ___, ___, and ___ project issues that need ___.',
+      'A tool to ___, ___, and ___ project issues that need ___.',
     fillBlanks: ['document', 'monitor', 'track', 'resolution'],
     rubric: [
       { concept: 'document, monitor, and track issues', labelEs: 'Documentar, monitorear y rastrear problemas actuales', synonyms: ['document', 'monitor', 'track', 'issues'], weight: 2.5 },
@@ -734,15 +734,15 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Status Report vs. Progress Report',
     question: 'Define "Status Report" and "Progress Report".',
     options: [
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'A document (main output of Identify Stakeholders) recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'A grid grouping stakeholders by power and interest: Monitor, Keep Informed, Keep Satisfied, and Manage Closely.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
     ],
     correctAnswer:
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
     fillBlankTemplate:
-      '___ reports describe where the project stands at a specific ___ in time; ___ reports describe what the team has ___ during a certain time period.',
+      '___ reports show standing at one ___ in time; ___ reports show what was ___ over a period.',
     fillBlanks: ['Status', 'point', 'progress', 'accomplished'],
     rubric: [
       { concept: 'status = where project stands at a point in time', labelEs: 'Status: dónde está el proyecto en un momento específico', synonyms: ['status', 'stands', 'point in time'], weight: 2 },
@@ -768,15 +768,15 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Expectations Management Matrix',
     question: 'Define "Expectations Management Matrix".',
     options: [
-      'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
-      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
+      'The leading agile method for complex, innovative projects using short sprints, 3 roles, 3 artifacts, and 4 ceremonies.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
     ],
     correctAnswer:
-      'A tool that includes a list of measures of success as well as priorities, expectations, and guidelines related to each measure to help align key stakeholders.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
     fillBlankTemplate:
-      'An expectations management matrix includes a list of measures of ___ as well as ___, ___, and ___ related to each measure.',
+      'A table listing measures of ___ with ___, ___, and ___.',
     fillBlanks: ['success', 'priorities', 'expectations', 'guidelines'],
     rubric: [
       { concept: 'measures of success', labelEs: 'Lista de medidas de éxito (scope, time, cost, etc.)', synonyms: ['measures of success', 'success'], weight: 1.5 },
@@ -802,15 +802,15 @@ export const T7_QUESTIONS: Question[] = [
     term: 'Lessons-Learned Report',
     question: 'Define "Lessons-Learned Report".',
     options: [
-      'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',
-      'A document recording basic information on stakeholders: identification info, assessment info, and classification (internal/external), excluding sensitive information.',
-      'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
-      'A tool used to document, monitor, and track project issues that need resolution (preventing unresolved issues from causing stakeholder conflict).',
+      'A reflective report documenting what the team learned from a project to help future projects.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'People (internal or external) involved in or affected by project activities, including opponents.',
     ],
     correctAnswer:
-      'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',
+      'A reflective report documenting what the team learned from a project to help future projects.',
     fillBlankTemplate:
-      'A lessons-learned report is a ___ statement documenting important information ___ from working on a project to help ___ projects.',
+      'A ___ report documenting what was ___ to help ___ projects.',
     fillBlanks: ['reflective', 'learned', 'future'],
     rubric: [
       { concept: 'reflective statement documenting what was learned', labelEs: 'Declaración reflexiva con lo aprendido en el proyecto', synonyms: ['reflective', 'documents', 'learned', 'challenges', 'problems'], weight: 2.5 },

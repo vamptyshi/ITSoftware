@@ -628,15 +628,15 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Project Risk',
     question: 'Define "Project Risk".',
     options: [
-      'An uncertainty that can have a negative or positive effect on meeting project objectives.',
-      'A product produced as part of a project, which can be product-related or process-related.',
-      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
-      'A time-phased budget that project managers use to measure and monitor cost performance.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
+      'Assessing the probability and impact of identified risks to rank their priority.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
+      'The amount of individual resources a schedule needs during specific time periods.',
     ],
     correctAnswer:
-      'An uncertainty that can have a negative or positive effect on meeting project objectives.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
     fillBlankTemplate:
-      'A project risk is an ___ that can have a ___ or ___ effect on meeting project ___.',
+      'An ___ that can have a ___ or ___ effect on project ___.',
     fillBlanks: ['uncertainty', 'negative', 'positive', 'objectives'],
     rubric: [
       { concept: 'uncertainty', labelEs: 'Incertidumbre / evento incierto', synonyms: ['uncertainty', 'uncertain'], weight: 1.5 },
@@ -663,16 +663,16 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Qualitative Risk Analysis',
     question: 'Define "Qualitative Risk Analysis".',
     options: [
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'Assessing the probability and impact of identified risks to rank their priority.',
+      'A clear description of required contract work so suppliers can check capability and set a price.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
     ],
     correctAnswer:
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
+      'Assessing the probability and impact of identified risks to rank their priority.',
     fillBlankTemplate:
-      'Qualitative risk analysis assesses the ___ and ___ of identified risks to determine their ___ and ___.',
-    fillBlanks: ['likelihood', 'impact', 'magnitude', 'priority'],
+      'Assessing the ___ and ___ of risks to rank their ___.',
+    fillBlanks: ['probability', 'impact', 'priority'],
     rubric: [
       { concept: 'assess likelihood/probability and impact', labelEs: 'Evaluar la probabilidad y el impacto de riesgos identificados', synonyms: ['likelihood', 'probability', 'impact', 'assess'], weight: 2 },
       { concept: 'determine magnitude and priority', labelEs: 'Determinar su magnitud y prioridad (ranking)', synonyms: ['magnitude', 'priority', 'prioritize', 'rank'], weight: 2 },
@@ -698,15 +698,15 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Risk Register',
     question: 'Define "Risk Register".',
     options: [
-      'A document containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'Residual risks remain after responses are applied; secondary risks are new risks caused directly by a response.',
     ],
     correctAnswer:
-      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
     fillBlankTemplate:
-      'A risk register is a document containing the results of risk management processes that documents potential ___ ___ and related information (triggers, owners, responses, status).',
+      'A table recording identified ___ ___, triggers, responses, owners, and status.',
     fillBlanks: ['risk', 'events'],
     rubric: [
       { concept: 'document of risk management results', labelEs: 'Documento/tabla con resultados de procesos de riesgo', synonyms: ['document', 'table', 'spreadsheet', 'results'], weight: 1.5 },
@@ -732,15 +732,15 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Residual Risk vs. Secondary Risk',
     question: 'Define "Residual Risk" and "Secondary Risk".',
     options: [
-      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
+      'Residual risks remain after responses are applied; secondary risks are new risks caused directly by a response.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'A simulation method that runs a model many times to produce a probability distribution of results.',
     ],
     correctAnswer:
-      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
+      'Residual risks remain after responses are applied; secondary risks are new risks caused directly by a response.',
     fillBlankTemplate:
-      '___ risks remain after all response strategies are implemented, whereas ___ risks are a direct result of implementing a risk ___.',
+      '___ risks remain after responses; ___ risks are caused directly by a ___.',
     fillBlanks: ['Residual', 'secondary', 'response'],
     rubric: [
       { concept: 'residual = remain after responses', labelEs: 'Residual: permanecen después de aplicar las respuestas', synonyms: ['residual', 'remain', 'after'], weight: 2 },
@@ -766,16 +766,16 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Expected Monetary Value (EMV)',
     question: 'Define "Expected Monetary Value (EMV)".',
     options: [
-      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes.',
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
+      'The weighted average of possible monetary outcomes, multiplied by their probabilities.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
+      'Assessing the probability and impact of identified risks to rank their priority.',
+      'A task at the lowest level of the WBS that the team estimates, monitors, and controls.',
     ],
     correctAnswer:
-      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
+      'The weighted average of possible monetary outcomes, multiplied by their probabilities.',
     fillBlankTemplate:
-      'EMV is a ___ average of the possible ___ for a decision, weighted by the ___ of the outcomes.',
-    fillBlanks: ['weighted', 'payoffs', 'probabilities'],
+      'The ___ average of possible monetary ___, multiplied by their ___.',
+    fillBlanks: ['weighted', 'outcomes', 'probabilities'],
     rubric: [
       { concept: 'weighted average of payoffs', labelEs: 'Promedio ponderado de posibles pagos/resultados monetarios', synonyms: ['weighted average', 'payoffs', 'outcomes', 'monetary', 'sum of products'], weight: 2 },
       { concept: 'weighted by probabilities', labelEs: 'Ponderado por las probabilidades de cada resultado', synonyms: ['probabilities', 'probability'], weight: 2 },
@@ -800,16 +800,16 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Monte Carlo Analysis',
     question: 'Define "Monte Carlo Analysis".',
     options: [
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
-      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
+      'A simulation method that runs a model many times to produce a probability distribution of results.',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
+      'Informal acts or omissions by someone with real or apparent authority that legally act as a written change order.',
+      'The weighted average of possible monetary outcomes, multiplied by their probabilities.',
     ],
     correctAnswer:
-      'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
+      'A simulation method that runs a model many times to produce a probability distribution of results.',
     fillBlankTemplate:
-      'Monte Carlo analysis simulates a model’s outcome ___ times to provide a ___ ___ of the calculated results.',
-    fillBlanks: ['many', 'statistical', 'distribution'],
+      'A simulation that runs a model ___ times to produce a ___ ___ of results.',
+    fillBlanks: ['many', 'probability', 'distribution'],
     rubric: [
       { concept: 'simulates model many times', labelEs: 'Simula el resultado de un modelo muchas veces', synonyms: ['simulates', 'simulation', 'many times', 'repeat', 'iterations'], weight: 2 },
       { concept: 'statistical/probability distribution of results', labelEs: 'Genera una distribución estadística/probabilística de resultados', synonyms: ['statistical', 'distribution', 'probability'], weight: 2 },
@@ -834,15 +834,15 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Contingency Plan vs. Fallback Plan',
     question: 'Define "Contingency Plan" and "Fallback Plan".',
     options: [
-      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
-      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions (such as three-point estimates) to produce a statistical distribution of possible schedule or cost results.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'Residual risks remain after responses are applied; secondary risks are new risks caused directly by a response.',
     ],
     correctAnswer:
-      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
     fillBlankTemplate:
-      '___ plans are predefined actions if an identified risk occurs; ___ plans are for high-impact risks if reduction attempts are not ___.',
+      '___ plans are predefined actions if a risk happens; ___ plans are backups if reduction is not ___.',
     fillBlanks: ['Contingency', 'fallback', 'effective'],
     rubric: [
       { concept: 'contingency = predefined actions if identified risk occurs', labelEs: 'Contingency: acciones predefinidas si ocurre un riesgo identificado', synonyms: ['contingency', 'predefined', 'identified risk'], weight: 2 },
@@ -868,15 +868,15 @@ export const T6_QUESTIONS: Question[] = [
     term: 'Risk Breakdown Structure (RBS)',
     question: 'Define "Risk Breakdown Structure (RBS)".',
     options: [
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes.',
+      'A hierarchy of potential risk categories for a project.',
+      'A framework describing the phases of developing information systems.',
+      'The degree to which characteristics fulfill requirements.',
+      'The actual time worked on an activity plus elapsed calendar time.',
     ],
     correctAnswer:
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
+      'A hierarchy of potential risk categories for a project.',
     fillBlankTemplate:
-      'A Risk Breakdown Structure (RBS) is a ___ of potential risk ___ for a project.',
+      'A ___ of potential risk ___ for a project.',
     fillBlanks: ['hierarchy', 'categories'],
     rubric: [
       { concept: 'hierarchy of risk categories', labelEs: 'Jerarquía de categorías potenciales de riesgo', synonyms: ['hierarchy', 'hierarchical', 'categories', 'risk categories'], weight: 4 },

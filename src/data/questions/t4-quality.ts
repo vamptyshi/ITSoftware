@@ -705,15 +705,15 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality',
     question: 'Define "Quality" in project management.',
     options: [
-      'The degree to which a set of inherent characteristics fulfills requirements.',
-      'The processes involved in defining and controlling what is or is not included in a project.',
-      'The amount of individual resources an existing schedule requires during specific time periods.',
-      'A temporary endeavor undertaken to create a unique product, service, or result.',
+      'The degree to which characteristics fulfill requirements (conformance to requirements and fitness for use).',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
     ],
     correctAnswer:
-      'The degree to which a set of inherent characteristics fulfills requirements (including conformance to requirements and fitness for use).',
+      'The degree to which characteristics fulfill requirements (conformance to requirements and fitness for use).',
     fillBlankTemplate:
-      'Quality is the degree to which a set of inherent ___ fulfills ___ (conformance to requirements and ___ for use).',
+      'The degree to which ___ fulfill ___ (conformance and ___ for use).',
     fillBlanks: ['characteristics', 'requirements', 'fitness'],
     rubric: [
       { concept: 'degree characteristics fulfill requirements', labelEs: 'Grado en que características inherentes cumplen requisitos', synonyms: ['degree', 'characteristics', 'fulfills', 'requirements', 'stated or implied needs'], weight: 2.5 },
@@ -740,16 +740,16 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality Assurance',
     question: 'Define "Quality Assurance".',
     options: [
-      'The activities related to satisfying the relevant quality standards for a project.',
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
-      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
-      'The degree to which a set of inherent characteristics fulfills requirements.',
+      'Process-focused activities that ensure a project satisfies relevant quality standards.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
+      'A PMI model of three key PM skills: technical PM, strategic and business management, and leadership.',
+      'Cost of conformance (meeting requirements) plus cost of nonconformance (fixing failures).',
     ],
     correctAnswer:
-      'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
+      'Process-focused activities that ensure a project satisfies relevant quality standards.',
     fillBlankTemplate:
-      'Quality assurance describes the activities related to ___ the relevant quality ___ for a project.',
-    fillBlanks: ['satisfying', 'standards'],
+      'Activities that ensure a project ___ relevant quality ___.',
+    fillBlanks: ['satisfies', 'standards'],
     rubric: [
       { concept: 'activities related to satisfying quality standards', labelEs: 'Actividades para satisfacer los estándares de calidad del proyecto', synonyms: ['activities', 'satisfying', 'standards', 'quality standards', 'process'], weight: 3 },
       { concept: 'part of managing quality / process improvement', labelEs: 'Enfoque en procesos y mejora continua', synonyms: ['managing quality', 'processes', 'improvement', 'audit'], weight: 1 },
@@ -775,15 +775,15 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Cost of Quality',
     question: 'Define "Cost of Quality".',
     options: [
-      'The cost of conformance plus the cost of nonconformance.',
-      'A framework for describing the phases of developing information systems.',
-      'A description of the work required for a procurement.',
-      'The degree to which a set of inherent characteristics fulfills requirements.',
+      'Cost of conformance (meeting requirements) plus cost of nonconformance (fixing failures).',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A histogram sorted by frequency to find the vital few causes of most defects (80-20 rule).',
+      'A structured review of quality activities to find lessons learned and improve performance.',
     ],
     correctAnswer:
-      'The cost of conformance (delivering products that meet requirements and fitness for use) plus the cost of nonconformance (taking responsibility for failures or not meeting quality expectations).',
+      'Cost of conformance (meeting requirements) plus cost of nonconformance (fixing failures).',
     fillBlankTemplate:
-      'Cost of quality equals the cost of ___ plus the cost of ___.',
+      'Cost of ___ plus cost of ___.',
     fillBlanks: ['conformance', 'nonconformance'],
     rubric: [
       { concept: 'cost of conformance', labelEs: 'Costo de conformidad (cumplir requisitos)', synonyms: ['conformance', 'prevention', 'appraisal', 'meet requirements'], weight: 2 },
@@ -810,16 +810,16 @@ export const T4_QUESTIONS: Question[] = [
     term: 'CMMI (Capability Maturity Model Integration)',
     question: 'Define "CMMI (Capability Maturity Model Integration)".',
     options: [
-      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels.',
-      'The degree to which a set of inherent characteristics fulfills requirements (including conformance to requirements and fitness for use).',
-      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
-      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'The degree to which characteristics fulfill requirements (conformance to requirements and fitness for use).',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
     ],
     correctAnswer:
-      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
     fillBlankTemplate:
-      'CMMI is a ___ ___ approach that provides organizations with the essential elements of ___ processes across five levels.',
-    fillBlanks: ['process', 'improvement', 'effective'],
+      'A ___ ___ model with five levels: Initial, Managed, Defined, Quantitatively Managed, ___.',
+    fillBlanks: ['process', 'improvement', 'Optimizing'],
     rubric: [
       { concept: 'process improvement approach / maturity model', labelEs: 'Enfoque de mejora de procesos / modelo de madurez', synonyms: ['process improvement', 'maturity', 'approach', 'framework'], weight: 2 },
       { concept: 'essential elements of effective processes', labelEs: 'Elementos esenciales de procesos efectivos', synonyms: ['effective processes', 'essential elements', 'organization', 'division'], weight: 1 },
@@ -846,15 +846,15 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Six Sigma',
     question: 'Define "Six Sigma".',
     options: [
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
-      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
     ],
     correctAnswer:
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
     fillBlankTemplate:
-      'Six Sigma is a quality system focused on reducing ___ and targeting no more than ___ defects per ___ opportunities using ___.',
+      'A quality system that reduces ___, targeting at most ___ defects per ___ opportunities via ___.',
     fillBlanks: ['variation', '3.4', 'million', 'DMAIC'],
     rubric: [
       { concept: 'reducing variation / improving processes', labelEs: 'Mejorar procesos reduciendo la variación', synonyms: ['variation', 'improve', 'processes', 'business success', 'statistical'], weight: 1.5 },
@@ -881,15 +881,15 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Control Chart',
     question: 'Define "Control Chart".',
     options: [
-      'A graphic display of data that illustrates the results of a process over time to determine whether the process is in control or out of control.',
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
-      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
-      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels.',
+      'A chart showing process data over time to see if a process is in control or out of control.',
+      'The degree to which characteristics fulfill requirements (conformance to requirements and fitness for use).',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
+      'A histogram sorted by frequency to find the vital few causes of most defects (80-20 rule).',
     ],
     correctAnswer:
-      'A graphic display of data that illustrates the results of a process over time to determine whether the process is in control or out of control.',
+      'A chart showing process data over time to see if a process is in control or out of control.',
     fillBlankTemplate:
-      'A control chart is a graphic display of data showing the results of a ___ over ___ to determine whether it is in ___ or out of control.',
+      'A chart of ___ data over ___ to see if it is in ___ or out of control.',
     fillBlanks: ['process', 'time', 'control'],
     rubric: [
       { concept: 'graphic display of process over time', labelEs: 'Gráfico de resultados de un proceso a lo largo del tiempo', synonyms: ['graphic', 'display', 'process', 'over time'], weight: 2 },
@@ -915,15 +915,15 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Pareto Chart',
     question: 'Define "Pareto Chart".',
     options: [
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
-      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability, Consultation (who provides needed info), and Informed.',
+      'A histogram sorted by frequency to find the vital few causes of most defects (80-20 rule).',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'A structured review of quality activities to find lessons learned and improve performance.',
+      'Cost of conformance (meeting requirements) plus cost of nonconformance (fixing failures).',
     ],
     correctAnswer:
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
+      'A histogram sorted by frequency to find the vital few causes of most defects (80-20 rule).',
     fillBlankTemplate:
-      'A Pareto chart is a ___ ordered by ___ of occurrence to identify the ___ few contributors (___ rule).',
+      'A ___ sorted by ___ to find the ___ few causes (___ rule).',
     fillBlanks: ['histogram', 'frequency', 'vital', '80-20'],
     rubric: [
       { concept: 'histogram ordered by frequency', labelEs: 'Histograma ordenado por frecuencia de ocurrencia', synonyms: ['histogram', 'frequency', 'ordered', 'bar'], weight: 2 },
@@ -949,16 +949,16 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Statistical Sampling',
     question: 'Define "Statistical Sampling".',
     options: [
-      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
-      'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
+      'The amount of individual resources a schedule needs during specific time periods.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
+      'A Scrum chart showing remaining sprint work day by day compared to an ideal line.',
     ],
     correctAnswer:
-      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
     fillBlankTemplate:
-      'Statistical sampling involves choosing ___ of a ___ of interest for ___.',
-    fillBlanks: ['part', 'population', 'inspection'],
+      'Choosing ___ of a ___ to ___ when checking everything is impractical.',
+    fillBlanks: ['part', 'population', 'inspect'],
     rubric: [
       { concept: 'choosing part of population', labelEs: 'Elegir una parte/muestra de una población', synonyms: ['part', 'subset', 'sample', 'population'], weight: 2.5 },
       { concept: 'for inspection', labelEs: 'Para inspección/análisis (cuando revisar todo es impráctico)', synonyms: ['inspection', 'inspect', 'impractical', 'sample size'], weight: 1.5 },
@@ -983,16 +983,16 @@ export const T4_QUESTIONS: Question[] = [
     term: 'Quality Audit',
     question: 'Define "Quality Audit".',
     options: [
-      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
+      'A structured review of quality activities to find lessons learned and improve performance.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'The degree to which characteristics fulfill requirements (conformance to requirements and fitness for use).',
+      'A histogram sorted by frequency to find the vital few causes of most defects (80-20 rule).',
     ],
     correctAnswer:
-      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
+      'A structured review of quality activities to find lessons learned and improve performance.',
     fillBlankTemplate:
-      'A quality audit is a ___ review of specific quality management ___ that helps identify ___ ___ to improve performance.',
-    fillBlanks: ['structured', 'activities', 'lessons', 'learned'],
+      'A ___ review of quality activities to find ___ ___ and improve performance.',
+    fillBlanks: ['structured', 'lessons', 'learned'],
     rubric: [
       { concept: 'structured review of quality activities', labelEs: 'Revisión estructurada de actividades de gestión de calidad', synonyms: ['structured review', 'review', 'quality management activities'], weight: 2 },
       { concept: 'identify lessons learned / improve performance', labelEs: 'Identificar lecciones aprendidas para mejorar desempeño actual o futuro', synonyms: ['lessons learned', 'improve', 'performance', 'future'], weight: 2 },

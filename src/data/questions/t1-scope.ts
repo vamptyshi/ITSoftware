@@ -727,15 +727,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope',
     question: 'Define "Scope" in project management.',
     options: [
-      'All the work involved in creating the products of the project and the processes used to create them.',
-      'The processes involved in defining and controlling what is or is not included in a project.',
-      'A product produced as part of a project, which can be product-related or process-related.',
-      'The highest-priority items from the product backlog selected to be completed within a single sprint.',
+      'All the work to create the project products and the processes used to create them.',
+      'A network technique that finds the longest path to predict total project duration.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
+      'The amount of individual resources a schedule needs during specific time periods.',
     ],
     correctAnswer:
-      'All the work involved in creating the products of the project and the processes used to create them.',
+      'All the work to create the project products and the processes used to create them.',
     fillBlankTemplate:
-      'Scope refers to all the ___ involved in creating the ___ of the project and the ___ used to create them.',
+      'All the ___ to create the project ___ and the ___ used to create them.',
     fillBlanks: ['work', 'products', 'processes'],
     rubric: [
       { concept: 'all the work', labelEs: 'Todo el trabajo involucrado', synonyms: ['work', 'all work', 'total work', 'tasks'], weight: 1.5 },
@@ -763,15 +763,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Project Scope Management',
     question: 'Define "Project Scope Management".',
     options: [
-      'The processes involved in defining and controlling what is or is not included in a project.',
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
-      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
-      'A product produced as part of a project, which can be product-related or process-related.',
+      'The processes for defining and controlling what is or is not included in a project.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
+      'A framework describing the phases of developing information systems (such as waterfall or spiral).',
+      'A document that gives detailed information about each WBS item to clarify the work.',
     ],
     correctAnswer:
-      'The processes involved in defining and controlling what is or is not included in a project.',
+      'The processes for defining and controlling what is or is not included in a project.',
     fillBlankTemplate:
-      'Project scope management includes the processes involved in ___ and ___ what is or is ___ included in a project.',
+      'The processes for ___ and ___ what is or is ___ included in a project.',
     fillBlanks: ['defining', 'controlling', 'not'],
     rubric: [
       { concept: 'processes', labelEs: 'Procesos involucrados', synonyms: ['process', 'processes'], weight: 1 },
@@ -799,15 +799,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Deliverable',
     question: 'Define "Deliverable".',
     options: [
-      'A product produced as part of a project, which can be product-related or process-related.',
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
-      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
-      'The processes involved in defining and controlling what is or is not included in a project.',
+      'A product or service produced in a project; it can be product-related or process-related.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A holistic, analytical way to solve complex problems using systems philosophy, analysis, and management.',
+      'The tendency for project scope to keep getting bigger and bigger without formal control.',
     ],
     correctAnswer:
-      'A product produced as part of a project, which can be product-related (such as hardware or software) or process-related (such as a planning document or meeting minutes).',
+      'A product or service produced in a project; it can be product-related or process-related.',
     fillBlankTemplate:
-      'A deliverable is a ___ produced as part of a project; it can be ___-related or ___-related.',
+      'A ___ produced in a project; it can be ___-related or ___-related.',
     fillBlanks: ['product', 'product', 'process'],
     rubric: [
       { concept: 'product or service produced', labelEs: 'Producto o servicio producido como parte del proyecto', synonyms: ['product', 'service', 'output', 'produced'], weight: 2 },
@@ -833,15 +833,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Work Breakdown Structure (WBS)',
     question: 'Define "Work Breakdown Structure (WBS)".',
     options: [
-      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
+      'A deliverable-oriented grouping of project work that defines the total scope of the project.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'The approved project scope statement, the WBS, and the WBS dictionary used to measure scope.',
+      'A table that lists requirements, their attributes, and their status to make sure all are met.',
     ],
     correctAnswer:
-      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
+      'A deliverable-oriented grouping of project work that defines the total scope of the project.',
     fillBlankTemplate:
-      'A WBS is a ___-oriented grouping of the ___ involved in a project that defines the ___ ___ of the project.',
+      'A ___-oriented grouping of project ___ that defines the ___ ___ of the project.',
     fillBlanks: ['deliverable', 'work', 'total', 'scope'],
     rubric: [
       { concept: 'deliverable-oriented grouping', labelEs: 'Agrupación orientada a entregables', synonyms: ['deliverable-oriented', 'deliverable', 'grouping', 'hierarchical', 'decomposition'], weight: 1.5 },
@@ -869,15 +869,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Work Package',
     question: 'Define "Work Package".',
     options: [
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
-      'All the work involved in creating the products of the project and the processes used to create them.',
-      'The processes involved in defining and controlling what is or is not included in a project.',
-      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
+      'A task at the lowest level of the WBS that the team estimates, monitors, and controls.',
+      'The processes for defining and controlling what is or is not included in a project.',
+      'A document that gives detailed information about each WBS item to clarify the work.',
+      'All the work to create the project products and the processes used to create them.',
     ],
     correctAnswer:
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
+      'A task at the lowest level of the WBS that the team estimates, monitors, and controls.',
     fillBlankTemplate:
-      'A work package is a ___ at the ___ level of the WBS that represents the level of work the project ___ and ___.',
+      'A ___ at the ___ level of the WBS that the team estimates, ___, and ___.',
     fillBlanks: ['task', 'lowest', 'monitors', 'controls'],
     rubric: [
       { concept: 'lowest level of WBS', labelEs: 'Nivel más bajo del WBS', synonyms: ['lowest level', 'bottom level', 'lowest', 'bottom', 'wbs'], weight: 2 },
@@ -904,15 +904,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'WBS Dictionary',
     question: 'Define "WBS Dictionary".',
     options: [
-      'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
-      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
+      'A document that gives detailed information about each WBS item to clarify the work.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
+      'A framework describing the phases of developing information systems (such as waterfall or spiral).',
+      'The processes for defining and controlling what is or is not included in a project.',
     ],
     correctAnswer:
-      'A document that describes detailed information about each WBS item to clarify the work involved in each task.',
+      'A document that gives detailed information about each WBS item to clarify the work.',
     fillBlankTemplate:
-      'A WBS dictionary is a document that describes ___ ___ about each ___ item.',
+      'A document that gives ___ ___ about each ___ item to clarify the work.',
     fillBlanks: ['detailed', 'information', 'WBS'],
     rubric: [
       { concept: 'document', labelEs: 'Documento complementario', synonyms: ['document', 'companion'], weight: 1 },
@@ -939,15 +939,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Requirements Traceability Matrix (RTM)',
     question: 'Define "Requirements Traceability Matrix (RTM)".',
     options: [
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
-      'A product produced as part of a project, which can be product-related (such as hardware or software) or process-related (such as a planning document or meeting minutes).',
-      'A network diagramming technique used to predict total project duration by determining the critical path (the longest path through the network diagram with the least slack).',
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
+      'A table that lists requirements, their attributes, and their status to make sure all are met.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'A document listing basic stakeholder info, assessment, and classification, without sensitive political data.',
+      'A deliverable-oriented grouping of project work that defines the total scope of the project.',
     ],
     correctAnswer:
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
+      'A table that lists requirements, their attributes, and their status to make sure all are met.',
     fillBlankTemplate:
-      'A Requirements Traceability Matrix is a ___ that lists requirements, their ___, and their ___ to ensure all requirements are addressed.',
+      'A ___ that lists requirements, their ___, and their ___ so all are met.',
     fillBlanks: ['table', 'attributes', 'status'],
     rubric: [
       { concept: 'table listing requirements', labelEs: 'Tabla que lista requisitos', synonyms: ['table', 'matrix', 'lists', 'requirements'], weight: 1.5 },
@@ -974,16 +974,16 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Baseline',
     question: 'Define "Scope Baseline".',
     options: [
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
-      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
-      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
+      'The approved project scope statement, the WBS, and the WBS dictionary used to measure scope.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'A deliverable-oriented grouping of project work that defines the total scope of the project.',
+      'A table that lists requirements, their attributes, and their status to make sure all are met.',
     ],
     correctAnswer:
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
+      'The approved project scope statement, the WBS, and the WBS dictionary used to measure scope.',
     fillBlankTemplate:
-      'The scope baseline includes the approved ___ ___ ___, the ___, and the ___ ___.',
-    fillBlanks: ['project', 'scope', 'statement', 'WBS', 'WBS', 'dictionary'],
+      'The approved project ___ ___, the ___, and the WBS ___.',
+    fillBlanks: ['scope', 'statement', 'WBS', 'dictionary'],
     rubric: [
       { concept: 'approved scope statement', labelEs: 'Project scope statement aprobado', synonyms: ['scope statement', 'approved'], weight: 1.5 },
       { concept: 'WBS', labelEs: 'Work Breakdown Structure (WBS)', synonyms: ['wbs', 'work breakdown structure'], weight: 1.25 },
@@ -1009,15 +1009,15 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Creep',
     question: 'Define "Scope Creep".',
     options: [
-      'The tendency for project scope to keep getting bigger and bigger during a project.',
-      'The activities related to satisfying the relevant quality standards for a project.',
-      'A tool used to document, monitor, and track project issues that need resolution.',
-      'A temporary endeavor undertaken to create a unique product, service, or result.',
+      'The tendency for project scope to keep getting bigger and bigger without formal control.',
+      'A task at the lowest level of the WBS that the team estimates, monitors, and controls.',
+      'The processes for defining and controlling what is or is not included in a project.',
+      'A document that gives detailed information about each WBS item to clarify the work.',
     ],
     correctAnswer:
-      'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
+      'The tendency for project scope to keep getting bigger and bigger without formal control.',
     fillBlankTemplate:
-      'Scope creep is the tendency for project ___ to become ___ and ___ without proper control.',
+      'The tendency for project ___ to keep getting ___ and ___ without control.',
     fillBlanks: ['scope', 'bigger', 'bigger'],
     rubric: [
       { concept: 'tendency for scope to grow', labelEs: 'Tendencia del alcance a crecer continuamente', synonyms: ['bigger', 'grow', 'expand', 'expansion', 'increase', 'tendency'], weight: 2.5 },
@@ -1044,16 +1044,16 @@ export const T1_QUESTIONS: Question[] = [
     term: 'Scope Validation (Validate Scope)',
     question: 'Define "Scope Validation (Validate Scope)".',
     options: [
-      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
+      'Formal acceptance of completed deliverables, usually through customer inspection and sign-off.',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
+      'A table that lists requirements, their attributes, and their status to make sure all are met.',
     ],
     correctAnswer:
-      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
+      'Formal acceptance of completed deliverables, usually through customer inspection and sign-off.',
     fillBlankTemplate:
-      'Scope validation involves ___ ___ of the completed project deliverables, often achieved by customer ___ and ___.',
-    fillBlanks: ['formal', 'acceptance', 'inspection', 'sign-off'],
+      'Formal ___ of completed deliverables through customer ___ and ___.',
+    fillBlanks: ['acceptance', 'inspection', 'sign-off'],
     rubric: [
       { concept: 'formal acceptance', labelEs: 'Aceptación formal', synonyms: ['formal acceptance', 'formalize', 'acceptance', 'accept'], weight: 2 },
       { concept: 'completed deliverables', labelEs: 'Entregables completados del proyecto', synonyms: ['deliverables', 'completed', 'products'], weight: 1 },

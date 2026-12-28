@@ -908,14 +908,14 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Project".',
     options: [
       'A temporary endeavor undertaken to create a unique product, service, or result.',
-      'The amount of individual resources an existing schedule requires during specific time periods.',
-      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
-      'A framework for describing the phases of developing information systems.',
+      'Formal acceptance of completed deliverables, usually through customer inspection and sign-off.',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
+      'Shared assumptions, values, and behaviors that define how an organization works.',
     ],
     correctAnswer:
       'A temporary endeavor undertaken to create a unique product, service, or result.',
     fillBlankTemplate:
-      'A project is a ___ endeavor undertaken to create a ___ product, ___, or ___.',
+      'A ___ endeavor to create a ___ product, ___, or ___.',
     fillBlanks: ['temporary', 'unique', 'service', 'result'],
     rubric: [
       { concept: 'temporary endeavor', labelEs: 'Esfuerzo temporal (inicio y fin)', synonyms: ['temporary', 'endeavor', 'finite'], weight: 2 },
@@ -941,15 +941,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Project Management',
     question: 'Define "Project Management".',
     options: [
-      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
-      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
+      'Applying knowledge, skills, tools, and techniques to project activities to meet requirements.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'A linear SDLC model with fixed stages: analysis, design, construction, testing, and support.',
+      'A formal document that authorizes a project, sets objectives, and lets the PM use resources.',
     ],
     correctAnswer:
-      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
+      'Applying knowledge, skills, tools, and techniques to project activities to meet requirements.',
     fillBlankTemplate:
-      'Project management is the application of ___, ___, ___, and ___ to project activities to meet project ___.',
+      'Applying ___, ___, ___, and ___ to project activities to meet ___.',
     fillBlanks: ['knowledge', 'skills', 'tools', 'techniques', 'requirements'],
     rubric: [
       { concept: 'knowledge, skills, tools, techniques', labelEs: 'Aplicación de conocimientos, habilidades, herramientas y técnicas', synonyms: ['knowledge', 'skills', 'tools', 'techniques', 'application'], weight: 2 },
@@ -977,15 +977,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Systems Approach',
     question: 'Define "Systems Approach".',
     options: [
-      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
-      'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
-      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
-      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
+      'A holistic, analytical way to solve complex problems using systems philosophy, analysis, and management.',
+      'A PMI model of three key PM skills: technical PM, strategic and business management, and leadership.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
+      'A framework describing the phases of developing information systems (such as waterfall or spiral).',
     ],
     correctAnswer:
-      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
+      'A holistic, analytical way to solve complex problems using systems philosophy, analysis, and management.',
     fillBlankTemplate:
-      'A systems approach is a ___ and ___ approach to solving complex problems that includes systems ___, systems ___, and systems ___.',
+      'A ___, ___ way to solve complex problems using systems ___, ___, and ___.',
     fillBlanks: ['holistic', 'analytical', 'philosophy', 'analysis', 'management'],
     rubric: [
       { concept: 'holistic and analytical approach', labelEs: 'Enfoque holístico y analítico para problemas complejos', synonyms: ['holistic', 'analytical', 'complex problems', 'solving'], weight: 1.5 },
@@ -1014,15 +1014,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'PMI Talent Triangle',
     question: 'Define "PMI Talent Triangle".',
     options: [
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
+      'A PMI model of three key PM skills: technical PM, strategic and business management, and leadership.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
     ],
     correctAnswer:
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A PMI model of three key PM skills: technical PM, strategic and business management, and leadership.',
     fillBlankTemplate:
-      'The PMI Talent Triangle emphasizes three skill areas: ___ project management, ___ and ___ management, and ___.',
+      'A PMI model of three skills: ___ PM, ___ and ___ management, and ___.',
     fillBlanks: ['technical', 'strategic', 'business', 'leadership'],
     rubric: [
       { concept: 'technical PM skills', labelEs: 'Habilidades técnicas de gestión de proyectos', synonyms: ['technical', 'technical project management'], weight: 1.35 },
@@ -1050,15 +1050,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Systems Development Life Cycle (SDLC)',
     question: 'Define "Systems Development Life Cycle (SDLC)".',
     options: [
-      'A framework for describing the phases of developing information systems.',
-      'A time-phased budget that project managers use to measure and monitor cost performance.',
-      'A product produced as part of a project, which can be product-related or process-related.',
+      'A framework describing the phases of developing information systems.',
+      'A formal group of people responsible for approving or rejecting changes on a project.',
+      'The processes for defining and controlling what is or is not included in a project.',
       'A temporary endeavor undertaken to create a unique product, service, or result.',
     ],
     correctAnswer:
-      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
+      'A framework describing the phases of developing information systems.',
     fillBlankTemplate:
-      'SDLC is a ___ for describing the ___ of developing ___ ___.',
+      'A ___ describing the ___ of developing ___ ___.',
     fillBlanks: ['framework', 'phases', 'information', 'systems'],
     rubric: [
       { concept: 'framework', labelEs: 'Marco de trabajo / modelo', synonyms: ['framework', 'model', 'process'], weight: 1.2 },
@@ -1086,15 +1086,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Waterfall Model',
     question: 'Define "Waterfall Model".',
     options: [
-      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
-      'Choosing part of a population of interest for inspection when studying every member of the population is impractical or impossible.',
-      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
-      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
+      'A linear SDLC model with fixed stages: analysis, design, construction, testing, and support.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'A formal document that authorizes a project, sets objectives, and lets the PM use resources.',
+      'Applying knowledge, skills, tools, and techniques to project activities to meet requirements.',
     ],
     correctAnswer:
-      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
+      'A linear SDLC model with fixed stages: analysis, design, construction, testing, and support.',
     fillBlankTemplate:
-      'The waterfall model is an SDLC model with well-defined, ___ stages of systems ___, ___, ___, ___, and ___.',
+      'A ___ SDLC model with fixed stages: ___, ___, ___, ___, and ___.',
     fillBlanks: ['linear', 'analysis', 'design', 'construction', 'testing', 'support'],
     rubric: [
       { concept: 'well-defined linear stages', labelEs: 'Etapas lineales y bien definidas (secuenciales)', synonyms: ['linear', 'sequential', 'well-defined', 'stages', 'phases'], weight: 2 },
@@ -1121,16 +1121,16 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Project Charter',
     question: 'Define "Project Charter".',
     options: [
-      'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
-      'The cost of conformance (delivering products that meet requirements and fitness for use) plus the cost of nonconformance (taking responsibility for failures or not meeting quality expectations).',
+      'A formal document that authorizes a project, sets objectives, and lets the PM use resources.',
+      'A linear SDLC model with fixed stages: analysis, design, construction, testing, and support.',
+      'A group of related projects managed together to get benefits not available individually.',
+      'A formal group of people responsible for approving or rejecting changes on a project.',
     ],
     correctAnswer:
-      'A document that formally recognizes the existence of a project, provides direction on the project’s objectives and management, and authorizes the project manager to use organizational resources.',
+      'A formal document that authorizes a project, sets objectives, and lets the PM use resources.',
     fillBlankTemplate:
-      'A project charter is a document that ___ recognizes the existence of a project, provides direction on its ___ and management, and ___ the project manager to use organizational resources.',
-    fillBlanks: ['formally', 'objectives', 'authorizes'],
+      'A formal document that ___ a project, sets ___, and lets the PM use ___.',
+    fillBlanks: ['authorizes', 'objectives', 'resources'],
     rubric: [
       { concept: 'formally recognizes existence', labelEs: 'Reconoce/autoriza formalmente la existencia del proyecto', synonyms: ['formally', 'authorizes', 'existence', 'recognizes'], weight: 1.5 },
       { concept: 'direction on objectives and management', labelEs: 'Da dirección sobre objetivos y gestión', synonyms: ['objectives', 'direction', 'management', 'goals'], weight: 1.25 },
@@ -1157,16 +1157,16 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Project Management Plan',
     question: 'Define "Project Management Plan".',
     options: [
-      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
-      'The application of knowledge, skills, tools, and techniques to project activities to meet project requirements.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'A PMI model of three key PM skills: technical PM, strategic and business management, and leadership.',
     ],
     correctAnswer:
-      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
     fillBlankTemplate:
-      'A project management plan is a document used to ___ all project planning documents and help guide a project’s ___ and ___.',
-    fillBlanks: ['coordinate', 'execution', 'control'],
+      'A document that ___ all planning documents and guides ___ and ___.',
+    fillBlanks: ['coordinates', 'execution', 'control'],
     rubric: [
       { concept: 'coordinate all planning documents', labelEs: 'Coordina todos los documentos/planes subsidiarios de planificación', synonyms: ['coordinate', 'planning documents', 'subsidiary', 'coherent', 'integrates'], weight: 2 },
       { concept: 'guide execution and control', labelEs: 'Guía la ejecución y el control del proyecto', synonyms: ['guide', 'execution', 'control', 'monitoring'], weight: 2 },
@@ -1192,16 +1192,16 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Program',
     question: 'Define "Program" in project management.',
     options: [
-      'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
-      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
+      'A group of related projects managed together to get benefits not available individually.',
+      'A holistic, analytical way to solve complex problems using systems philosophy, analysis, and management.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A formal group of people responsible for approving or rejecting changes on a project.',
     ],
     correctAnswer:
-      'A group of related projects managed in a coordinated manner to obtain benefits and control not available from managing them individually.',
+      'A group of related projects managed together to get benefits not available individually.',
     fillBlankTemplate:
-      'A program is a group of ___ projects managed in a ___ manner to obtain ___ and control not available from managing them ___.',
-    fillBlanks: ['related', 'coordinated', 'benefits', 'individually'],
+      'A group of ___ projects managed ___ to get ___ not available individually.',
+    fillBlanks: ['related', 'together', 'benefits'],
     rubric: [
       { concept: 'group of related projects', labelEs: 'Grupo de proyectos relacionados', synonyms: ['related projects', 'group of projects', 'related'], weight: 1.5 },
       { concept: 'managed in coordinated manner', labelEs: 'Gestionados de manera coordinada', synonyms: ['coordinated', 'managed together'], weight: 1.25 },
@@ -1228,14 +1228,14 @@ export const T2_QUESTIONS: Question[] = [
     question: 'Define "Change Control Board (CCB)".',
     options: [
       'A formal group of people responsible for approving or rejecting changes on a project.',
-      'All the work involved in creating the products of the project and the processes used to create them.',
-      'A temporary endeavor undertaken to create a unique product, service, or result.',
-      'A framework for describing the phases of developing information systems.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
+      'A group of related projects managed together to get benefits not available individually.',
+      'Shared assumptions, values, and behaviors that define how an organization works.',
     ],
     correctAnswer:
       'A formal group of people responsible for approving or rejecting changes on a project.',
     fillBlankTemplate:
-      'A Change Control Board (CCB) is a ___ group of people responsible for ___ or ___ changes on a project.',
+      'A ___ group responsible for ___ or ___ project changes.',
     fillBlanks: ['formal', 'approving', 'rejecting'],
     rubric: [
       { concept: 'formal group of people', labelEs: 'Grupo formal de personas', synonyms: ['formal group', 'group', 'board', 'committee'], weight: 1.5 },
@@ -1261,15 +1261,15 @@ export const T2_QUESTIONS: Question[] = [
     term: 'Organizational Culture',
     question: 'Define "Organizational Culture".',
     options: [
-      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
-      'A network diagramming technique used to predict total project duration by determining the critical path.',
-      'All the work involved in creating the products of the project and the processes used to create them.',
-      'A formal group of people responsible for approving or rejecting changes on a project.',
+      'Shared assumptions, values, and behaviors that define how an organization works.',
+      'A temporary endeavor undertaken to create a unique product, service, or result.',
+      'A framework describing the phases of developing information systems.',
+      'Delaying tasks to resolve resource conflicts and create smoother resource usage.',
     ],
     correctAnswer:
-      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
+      'Shared assumptions, values, and behaviors that define how an organization works.',
     fillBlankTemplate:
-      'Organizational culture is a set of shared ___, ___, and ___ that characterize the functioning of an organization.',
+      'Shared ___, ___, and ___ that define how an organization works.',
     fillBlanks: ['assumptions', 'values', 'behaviors'],
     rubric: [
       { concept: 'shared assumptions, values, behaviors', labelEs: 'Conjunto de supuestos, valores y comportamientos compartidos', synonyms: ['shared', 'assumptions', 'values', 'behaviors'], weight: 2.5 },

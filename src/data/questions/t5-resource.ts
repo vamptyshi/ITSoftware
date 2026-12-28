@@ -723,15 +723,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Resource Loading',
     question: 'Define "Resource Loading".',
     options: [
-      'The amount of individual resources an existing schedule requires during specific time periods.',
-      'A deliverable-oriented grouping of the work involved in a project that defines the total scope of the project.',
-      'A document used to coordinate all project planning documents and help guide a project’s execution and control.',
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'The amount of individual resources a schedule needs during specific time periods.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
+      'People (internal or external) involved in or affected by project activities, including opponents.',
+      'Delaying tasks to resolve resource conflicts and create smoother resource usage.',
     ],
     correctAnswer:
-      'The amount of individual resources an existing schedule requires during specific time periods.',
+      'The amount of individual resources a schedule needs during specific time periods.',
     fillBlankTemplate:
-      'Resource loading refers to the ___ of individual ___ an existing ___ requires during specific time periods.',
+      'The ___ of individual ___ a ___ needs in specific time periods.',
     fillBlanks: ['amount', 'resources', 'schedule'],
     rubric: [
       { concept: 'amount of individual resources', labelEs: 'Cantidad de recursos individuales', synonyms: ['amount', 'resources', 'individual resources'], weight: 2 },
@@ -758,16 +758,16 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Resource Leveling',
     question: 'Define "Resource Leveling".',
     options: [
-      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
-      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
-      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
-      'The activities related to satisfying the relevant quality standards for a project (included within Managing Quality).',
+      'Delaying tasks to resolve resource conflicts and create smoother resource usage.',
+      'A clear description of required contract work so suppliers can check capability and set a price.',
+      'The amount of individual resources a schedule needs during specific time periods.',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
     ],
     correctAnswer:
-      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
+      'Delaying tasks to resolve resource conflicts and create smoother resource usage.',
     fillBlankTemplate:
-      'Resource leveling is a technique for resolving resource ___ by ___ tasks and creating a ___ distribution of resource usage.',
-    fillBlanks: ['conflicts', 'delaying', 'smoother'],
+      '___ tasks to resolve resource ___ and create ___ resource usage.',
+    fillBlanks: ['Delaying', 'conflicts', 'smoother'],
     rubric: [
       { concept: 'resolving resource conflicts / overallocation', labelEs: 'Resolver conflictos / sobreasignación de recursos', synonyms: ['conflicts', 'overallocation', 'over-allocation', 'resolve'], weight: 1.5 },
       { concept: 'delaying tasks', labelEs: 'Retrasando tareas', synonyms: ['delay', 'delaying', 'tasks', 'schedule'], weight: 1.5 },
@@ -793,15 +793,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Responsibility Assignment Matrix (RAM)',
     question: 'Define "Responsibility Assignment Matrix (RAM)".',
     options: [
-      'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
-      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
-      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
-      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
+      'Conforming to group values without critical debate, which can make a team stagnant.',
+      'A column chart showing how many human or physical resources are assigned over time.',
+      'The amount of individual resources a schedule needs during specific time periods.',
     ],
     correctAnswer:
-      'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
     fillBlankTemplate:
-      'A RAM maps the ___ of the project (WBS) to the ___ responsible for performing it (___).',
+      'A matrix that maps project ___ (WBS) to the ___ responsible (___).',
     fillBlanks: ['work', 'people', 'OBS'],
     rubric: [
       { concept: 'maps project work (WBS)', labelEs: 'Mapea el trabajo del proyecto (WBS)', synonyms: ['maps', 'work', 'wbs', 'tasks'], weight: 2 },
@@ -827,15 +827,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'RACI Chart',
     question: 'Define "RACI Chart" and explain its four letters.',
     options: [
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability, Consultation (who provides needed info), and Informed.',
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'A matrix that maps the work of the project (from the WBS) to the people or organizational units responsible for performing the work (from the OBS).',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
     ],
     correctAnswer:
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
     fillBlankTemplate:
-      'RACI stands for ___ (does the task), ___ (signs off; only one per row), ___ (provides info), and ___ (notified of results).',
+      'RACI stands for ___, ___ (only one per row), ___, and ___.',
     fillBlanks: ['Responsibility', 'Accountability', 'Consultation', 'Informed'],
     rubric: [
       { concept: 'Responsibility (does task)', labelEs: 'R = Responsibility (quien ejecuta)', synonyms: ['responsibility', 'responsible', 'does'], weight: 1 },
@@ -863,15 +863,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Emotional Intelligence (EI)',
     question: 'Define "Emotional Intelligence (EI)".',
     options: [
-      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
+      'Informal acts or omissions by someone with real or apparent authority that legally act as a written change order.',
+      'An agile, change-driven life cycle where detailed scope is set before each iteration to deliver a usable product.',
+      'The potential ability to influence behavior so people do things they would not do otherwise.',
     ],
     correctAnswer:
-      'Knowing and managing one’s own emotions and understanding the emotions of others for improved performance.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
     fillBlankTemplate:
-      'Emotional intelligence is knowing and ___ one’s own ___ and understanding the emotions of ___ for improved performance.',
+      'Knowing and ___ your own ___ and understanding ___’ emotions.',
     fillBlanks: ['managing', 'emotions', 'others'],
     rubric: [
       { concept: 'know and manage own emotions', labelEs: 'Conocer y gestionar las propias emociones', synonyms: ['own emotions', 'manage', 'managing', 'intrapersonal'], weight: 2 },
@@ -897,15 +897,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Intrinsic vs. Extrinsic Motivation',
     question: 'Define "Intrinsic Motivation" and "Extrinsic Motivation".',
     options: [
-      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
-      'A document containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
-      'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority (e.g., using a probability/impact matrix or top ten risk item tracking).',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
     ],
     correctAnswer:
-      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
     fillBlankTemplate:
-      '___ motivation is doing an activity for one’s own ___, while ___ motivation is doing it for a ___ or to avoid a ___.',
+      '___ motivation is for your own ___; ___ is for a ___ or to avoid ___.',
     fillBlanks: ['Intrinsic', 'enjoyment', 'extrinsic', 'reward', 'penalty'],
     rubric: [
       { concept: 'intrinsic = own enjoyment', labelEs: 'Intrínseca: por disfrute/interés propio', synonyms: ['intrinsic', 'enjoyment', 'own', 'interest'], weight: 2 },
@@ -932,16 +932,16 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Groupthink',
     question: 'Define "Groupthink".',
     options: [
-      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
-      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
-      'Formalizing acceptance of the completed project deliverables, often achieved through customer inspection and sign-off on key deliverables.',
-      'A holistic and analytical approach to solving complex problems that includes systems philosophy, systems analysis, and systems management.',
+      'Conforming to group values without critical debate, which can make a team stagnant.',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
+      'A column chart showing how many human or physical resources are assigned over time.',
+      'The amount of individual resources a schedule needs during specific time periods.',
     ],
     correctAnswer:
-      'Conformance to the values or ethical standards of a group, which can cause a team to become stagnant if conflicting viewpoints are absent.',
+      'Conforming to group values without critical debate, which can make a team stagnant.',
     fillBlankTemplate:
-      'Groupthink is ___ to the values or ethical standards of a ___, which can occur when there are no conflicting viewpoints.',
-    fillBlanks: ['conformance', 'group'],
+      '___ to ___ values without debate, which can make a team stagnant.',
+    fillBlanks: ['Conforming', 'group'],
     rubric: [
       { concept: 'conformance to group values/standards', labelEs: 'Conformidad con los valores o estándares del grupo', synonyms: ['conformance', 'values', 'standards', 'group'], weight: 2.5 },
       { concept: 'lack of conflicting viewpoints / stagnation', labelEs: 'Falta de puntos de vista críticos / estancamiento', synonyms: ['stagnant', 'no conflict', 'viewpoints', 'uncritical'], weight: 1.5 },
@@ -966,15 +966,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Resource Histogram',
     question: 'Define "Resource Histogram".',
     options: [
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
+      'A column chart showing how many human or physical resources are assigned over time.',
+      'A master document that coordinates all planning documents and guides project execution and control.',
+      'A framework describing the phases of developing information systems (such as waterfall or spiral).',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
     ],
     correctAnswer:
-      'A column chart showing the number of human or physical resources assigned to a project over time (and highlighting overallocations).',
+      'A column chart showing how many human or physical resources are assigned over time.',
     fillBlankTemplate:
-      'A resource histogram is a ___ chart showing the number of ___ or ___ resources assigned to a project over ___.',
+      'A ___ chart showing how many ___ or ___ resources are assigned over ___.',
     fillBlanks: ['column', 'human', 'physical', 'time'],
     rubric: [
       { concept: 'column chart', labelEs: 'Gráfico de columnas/barras', synonyms: ['column chart', 'bar chart', 'chart'], weight: 1 },
@@ -1000,16 +1000,16 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Team Charter',
     question: 'Define "Team Charter".',
     options: [
-      'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'Intrinsic motivation causes people to participate in an activity for their own enjoyment, whereas extrinsic motivation causes people to do something for a reward or to avoid a penalty.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
     ],
     correctAnswer:
-      'A document created by core project team members to guide how the team will function, covering team values, communication guidelines, decision-making, conflict resolution, and meeting guidelines.',
+      'A team-created document setting team values, communication rules, decision making, and conflict resolution.',
     fillBlankTemplate:
-      'A team charter guides how the project team will ___, including team ___, communication guidelines, and ___ resolution process.',
-    fillBlanks: ['operate', 'values', 'conflict'],
+      'A document setting team ___, communication rules, and ___ resolution to guide how the team will ___.',
+    fillBlanks: ['values', 'conflict', 'operate'],
     rubric: [
       { concept: 'guide how team operates/functions', labelEs: 'Guía cómo funcionará/operará el equipo', synonyms: ['guide', 'operate', 'function', 'teamwork'], weight: 2 },
       { concept: 'values, communication, decision, conflict', labelEs: 'Valores, reglas de comunicación, decisiones, conflictos y reuniones', synonyms: ['values', 'communication', 'decision', 'conflict', 'meeting', 'agreements'], weight: 2 },
@@ -1034,15 +1034,15 @@ export const T5_QUESTIONS: Question[] = [
     term: 'Power',
     question: 'Define "Power" in project resource management.',
     options: [
-      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
-      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
-      'The amount of individual resources an existing schedule requires during specific time periods.',
+      'The potential ability to influence behavior so people do things they would not do otherwise.',
+      'A process improvement model with five levels: Initial, Managed, Defined, Quantitatively Managed, Optimizing.',
+      'Knowing and managing your own emotions and understanding others’ emotions to improve performance.',
+      'A matrix that maps project work (WBS) to the people responsible for doing it (OBS).',
     ],
     correctAnswer:
-      'The potential ability to influence behavior to get people to do things they would not do otherwise.',
+      'The potential ability to influence behavior so people do things they would not do otherwise.',
     fillBlankTemplate:
-      'Power is the potential ability to ___ behavior to get people to do things they would ___ do otherwise.',
+      'The ability to ___ behavior so people do things they would ___ do otherwise.',
     fillBlanks: ['influence', 'not'],
     rubric: [
       { concept: 'potential ability to influence behavior', labelEs: 'Capacidad potencial de influir en el comportamiento', synonyms: ['ability', 'influence', 'behavior'], weight: 2 },

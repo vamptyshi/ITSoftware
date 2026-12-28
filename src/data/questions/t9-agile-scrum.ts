@@ -448,15 +448,15 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Scrum',
     question: 'Define "Scrum".',
     options: [
-      'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
-      'People (internal or external) involved in or affected by project activities, such as sponsors, project team, support staff, customers, users, suppliers, and even opponents to the project.',
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
+      'The leading agile method for complex, innovative projects using short sprints, 3 roles, 3 artifacts, and 4 ceremonies.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'An agile, change-driven life cycle where detailed scope is set before each iteration to deliver a usable product.',
     ],
     correctAnswer:
-      'The leading agile development method for completing projects with a complex, innovative scope of work, using self-directed cross-functional teams working in 2–4 week sprints.',
+      'The leading agile method for complex, innovative projects using short sprints, 3 roles, 3 artifacts, and 4 ceremonies.',
     fillBlankTemplate:
-      'Scrum is the leading ___ development method for completing projects with a ___, ___ scope of work using short ___.',
+      'The leading ___ method for ___, ___ projects using short ___.',
     fillBlanks: ['agile', 'complex', 'innovative', 'sprints'],
     rubric: [
       { concept: 'leading agile development method', labelEs: 'Método ágil líder de desarrollo', synonyms: ['agile', 'leading', 'method', 'framework'], weight: 1.5 },
@@ -484,15 +484,15 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Product Backlog',
     question: 'Define "Product Backlog".',
     options: [
-      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
-      'A hierarchy of potential risk categories for a project that helps project managers identify risks systematically.',
-      'Assessing the likelihood (probability) and impact of identified risks to determine their magnitude and priority.',
-      'A column chart showing the number of human or physical resources assigned to a project over time.',
+      'A list of project features prioritized by business value and managed by the Product Owner.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A Scrum chart showing remaining sprint work day by day compared to an ideal line.',
     ],
     correctAnswer:
-      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
+      'A list of project features prioritized by business value and managed by the Product Owner.',
     fillBlankTemplate:
-      'A product backlog is a list of ___ prioritized by ___ ___ (managed by the Product Owner).',
+      'A list of ___ prioritized by ___ ___.',
     fillBlanks: ['features', 'business', 'value'],
     rubric: [
       { concept: 'list of features/requirements', labelEs: 'Lista de funcionalidades/requisitos', synonyms: ['list', 'features', 'requirements', 'items'], weight: 1.5 },
@@ -518,15 +518,15 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Sprint Backlog',
     question: 'Define "Sprint Backlog".',
     options: [
-      'The highest-priority items from the product backlog selected to be completed within a single sprint.',
-      'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
-      'A list of features (requirements) prioritized by business value and managed by the Product Owner.',
-      'All the work involved in creating the products of the project and the processes used to create them.',
+      'The highest-priority items selected from the product backlog to finish in one sprint.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
+      'A Scrum chart showing remaining sprint work day by day compared to an ideal line.',
+      'A list of project features prioritized by business value and managed by the Product Owner.',
     ],
     correctAnswer:
-      'The highest-priority items from the product backlog selected to be completed within a single sprint.',
+      'The highest-priority items selected from the product backlog to finish in one sprint.',
     fillBlankTemplate:
-      'A sprint backlog consists of the ___-priority items from the ___ backlog to be completed within a ___.',
+      'The ___-priority items from the ___ backlog to finish in one ___.',
     fillBlanks: ['highest', 'product', 'sprint'],
     rubric: [
       { concept: 'highest-priority items from product backlog', labelEs: 'Ítems de mayor prioridad tomados del product backlog', synonyms: ['highest-priority', 'highest', 'priority', 'product backlog'], weight: 2 },
@@ -552,16 +552,16 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Burndown Chart',
     question: 'Define "Burndown Chart".',
     options: [
-      'A Scrum artifact that graphically displays the cumulative work remaining in a sprint on a day-by-day basis compared against an idealized burndown line.',
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
-      'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
-      'A reflective statement that documents important information learned from working on a project to help current and future projects run more smoothly.',
+      'A Scrum chart showing remaining sprint work day by day compared to an ideal line.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
+      'The amount of individual resources a schedule needs during specific time periods.',
+      'An uncertainty that can have a negative or positive effect on project objectives.',
     ],
     correctAnswer:
-      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'A Scrum chart showing remaining sprint work day by day compared to an ideal line.',
     fillBlankTemplate:
-      'A burndown chart shows the cumulative ___ ___ in a sprint on a ___-by-___ basis against an idealized line.',
-    fillBlanks: ['work', 'remaining', 'day', 'day'],
+      'A Scrum chart showing ___ sprint ___ ___-by-___ against an ideal line.',
+    fillBlanks: ['remaining', 'work', 'day', 'day'],
     rubric: [
       { concept: 'cumulative work remaining', labelEs: 'Trabajo acumulado restante (horas o puntos)', synonyms: ['remaining', 'work remaining', 'cumulative', 'hours', 'points'], weight: 2 },
       { concept: 'in a sprint day-by-day vs idealized line', labelEs: 'Día a día en un sprint comparado con línea ideal', synonyms: ['sprint', 'day-by-day', 'daily', 'idealized', 'graphically'], weight: 2 },
@@ -586,15 +586,15 @@ export const T9_QUESTIONS: Question[] = [
     term: 'Adaptive (Agile) Life Cycle',
     question: 'Define "Adaptive (Agile) Life Cycle".',
     options: [
-      'Also called agile or change-driven: a product life cycle where stakeholders define and approve detailed scope before the start of each iteration, producing a usable product at the end of each iteration.',
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'A process improvement approach that provides organizations with the essential elements of effective processes, structured into five levels (Initial, Managed, Defined, Quantitatively Managed, Optimizing).',
+      'An agile, change-driven life cycle where detailed scope is set before each iteration to deliver a usable product.',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'The leading agile method for complex, innovative projects using short sprints, 3 roles, 3 artifacts, and 4 ceremonies.',
     ],
     correctAnswer:
-      'Also called agile or change-driven: a product life cycle where stakeholders define and approve detailed scope before the start of each iteration, producing a usable product at the end of each iteration.',
+      'An agile, change-driven life cycle where detailed scope is set before each iteration to deliver a usable product.',
     fillBlankTemplate:
-      'In an adaptive (agile) life cycle, stakeholders define and approve detailed ___ before each ___, producing a ___ product at the end of each iteration.',
+      'An agile life cycle where detailed ___ is set before each ___ to deliver a ___ product.',
     fillBlanks: ['scope', 'iteration', 'usable'],
     rubric: [
       { concept: 'change-driven / agile', labelEs: 'Impulsado por el cambio (ágil)', synonyms: ['agile', 'change-driven', 'change'], weight: 1 },

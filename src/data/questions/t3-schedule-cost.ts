@@ -939,16 +939,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Critical Path Method (CPM)',
     question: 'Define "Critical Path Method (CPM)".',
     options: [
-      'A network diagramming technique used to predict total project duration by determining the critical path.',
-      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
-      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
+      'A network technique that finds the longest path to predict total project duration.',
+      'A network method for uncertain durations using optimistic, most likely, and pessimistic estimates.',
+      'A framework describing the phases of developing information systems (such as waterfall or spiral).',
+      'A significant project event with zero duration, used to set goals and track progress.',
     ],
     correctAnswer:
-      'A network diagramming technique used to predict total project duration by determining the critical path (the longest path through the network diagram with the least slack).',
+      'A network technique that finds the longest path to predict total project duration.',
     fillBlankTemplate:
-      'CPM is a ___ ___ technique used to predict total project ___ by finding the ___ path through the network.',
-    fillBlanks: ['network', 'diagramming', 'duration', 'longest'],
+      'A ___ technique that finds the ___ path to predict total project ___.',
+    fillBlanks: ['network', 'longest', 'duration'],
     rubric: [
       { concept: 'network diagramming technique', labelEs: 'Técnica de diagrama de red', synonyms: ['network', 'diagramming', 'technique'], weight: 1.5 },
       { concept: 'predict total project duration', labelEs: 'Predecir la duración total del proyecto', synonyms: ['predict', 'duration', 'total project duration', 'earliest time'], weight: 1.5 },
@@ -975,15 +975,15 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Duration',
     question: 'Define "Duration" in project schedule management.',
     options: [
-      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
-      'A set of shared assumptions, values, and behaviors that characterize the functioning of an organization.',
-      'A task at the lowest level of the WBS that represents the level of work the project monitors and controls.',
-      'A time-phased budget that project managers use to measure and monitor cost performance.',
+      'The actual time worked on an activity plus elapsed calendar time.',
+      'Choosing part of a population to inspect when checking every item is impractical.',
+      'The amount of individual resources a schedule needs during specific time periods.',
+      'Acquiring goods and services for a project from an outside source.',
     ],
     correctAnswer:
-      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
+      'The actual time worked on an activity plus elapsed calendar time.',
     fillBlankTemplate:
-      'Activity duration includes the actual amount of time ___ on an activity plus ___ time.',
+      'The actual time ___ on an activity plus ___ time.',
     fillBlanks: ['worked', 'elapsed'],
     rubric: [
       { concept: 'actual time worked', labelEs: 'Tiempo real trabajado en la actividad', synonyms: ['actual', 'time worked', 'work'], weight: 2 },
@@ -1010,16 +1010,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Milestone',
     question: 'Define "Milestone".',
     options: [
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'A weighted average of the possible monetary payoffs for a decision, weighted by the probabilities of the outcomes (sum of probability × outcome).',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'A significant project event with zero duration, used to set goals and track progress.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
+      'The time an activity can be delayed without delaying the planned project finish date.',
+      'Total cost of ownership: considering both development costs and ongoing support costs.',
     ],
     correctAnswer:
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
+      'A significant project event with zero duration, used to set goals and track progress.',
     fillBlankTemplate:
-      'A milestone is a ___ event that normally has ___ duration, used for setting schedule goals and ___ progress.',
-    fillBlanks: ['significant', 'no', 'monitoring'],
+      'A ___ project event with ___ duration used to track ___.',
+    fillBlanks: ['significant', 'zero', 'progress'],
     rubric: [
       { concept: 'significant event', labelEs: 'Evento significativo / logro clave', synonyms: ['significant', 'event', 'marker', 'accomplishment'], weight: 1.5 },
       { concept: 'zero / no duration', labelEs: 'Duración cero (sin duración)', synonyms: ['no duration', 'zero duration', 'zero'], weight: 1.5 },
@@ -1045,15 +1045,15 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Total Slack (Total Float)',
     question: 'Define "Total Slack (Total Float)".',
     options: [
-      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
-      'A network diagramming technique used to predict total project duration by determining the critical path.',
-      'The tendency for project scope to keep getting bigger and bigger (uncontrolled expansion of scope) during a project.',
-      'An SDLC model that has well-defined, linear stages of systems analysis, design, construction, testing, and support.',
+      'The time an activity can be delayed without delaying the planned project finish date.',
+      'A significant project event with zero duration, used to set goals and track progress.',
+      'A network technique that finds the longest path to predict total project duration.',
+      'A formal group of people responsible for approving or rejecting changes on a project.',
     ],
     correctAnswer:
-      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
+      'The time an activity can be delayed without delaying the planned project finish date.',
     fillBlankTemplate:
-      'Total slack is the amount of time an activity can be ___ from its early start without delaying the planned ___ ___ date.',
+      'The time an activity can be ___ without delaying the ___ ___ date.',
     fillBlanks: ['delayed', 'project', 'finish'],
     rubric: [
       { concept: 'amount of time activity can be delayed', labelEs: 'Tiempo que una actividad puede retrasarse', synonyms: ['time', 'delayed', 'delay', 'activity'], weight: 2 },
@@ -1079,16 +1079,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Free Slack (Free Float)',
     question: 'Define "Free Slack (Free Float)".',
     options: [
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
-      'The approved project scope statement and its associated WBS and WBS dictionary, used as the reference basis for measuring scope performance.',
-      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'The time an activity can be delayed without delaying the early start of any next activity.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'A table listing measures of success along with priorities, expectations, and guidelines for stakeholders.',
+      'A resource sacrificed or given up to reach a specific objective, usually measured in money.',
     ],
     correctAnswer:
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'The time an activity can be delayed without delaying the early start of any next activity.',
     fillBlankTemplate:
-      'Free slack is the amount of time an activity can be ___ without delaying the ___ ___ of any immediately ___ activities.',
-    fillBlanks: ['delayed', 'early', 'start', 'following'],
+      'The time an activity can be ___ without delaying the ___ ___ of the next activity.',
+    fillBlanks: ['delayed', 'early', 'start'],
     rubric: [
       { concept: 'time activity can be delayed', labelEs: 'Tiempo que una actividad puede retrasarse', synonyms: ['time', 'delayed', 'delay'], weight: 1.5 },
       { concept: 'without delaying early start of following activities', labelEs: 'Sin retrasar el inicio temprano (ES) de ninguna actividad sucesora inmediata', synonyms: ['early start', 'es', 'following', 'successor', 'succeeding', 'next'], weight: 2.5 },
@@ -1113,16 +1113,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Crashing',
     question: 'Define "Crashing" in schedule management.',
     options: [
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost.',
-      'A table that lists requirements, various attributes of each requirement, and the status of the requirements to ensure that all requirements are addressed.',
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
-      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
+      'A performance measurement method that integrates scope, time, and cost data against baselines.',
     ],
     correctAnswer:
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
     fillBlankTemplate:
-      'Crashing is a technique for making ___ and ___ trade-offs to obtain the greatest schedule ___ for the least incremental ___.',
-    fillBlanks: ['cost', 'schedule', 'compression', 'cost'],
+      'Adding ___ to ___ the schedule for the least extra ___.',
+    fillBlanks: ['resources', 'shorten', 'cost'],
     rubric: [
       { concept: 'cost and schedule trade-offs', labelEs: 'Compensación entre costo y cronograma (añadir recursos)', synonyms: ['cost', 'schedule', 'trade-off', 'trade-offs', 'resources'], weight: 1.5 },
       { concept: 'schedule compression', labelEs: 'Máxima compresión / acortar cronograma', synonyms: ['compression', 'shorten', 'compress'], weight: 1.5 },
@@ -1148,16 +1148,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'PERT (Program Evaluation and Review Technique)',
     question: 'Define "PERT (Program Evaluation and Review Technique)".',
     options: [
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
-      'A comprehensive and flexible system for achieving, sustaining, and maximizing business success by reducing process variation, targeting no more than 3.4 defects per million opportunities (typically using DMAIC).',
-      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
-      'A framework developed by PMI emphasizing the three types of skills project managers need to develop continuously: technical project management, strategic and business management, and leadership.',
+      'A network method for uncertain durations using optimistic, most likely, and pessimistic estimates.',
+      'Intrinsic motivation is doing work for your own enjoyment; extrinsic is doing it for a reward or to avoid penalty.',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
+      'A performance measurement method that integrates scope, time, and cost data against baselines.',
     ],
     correctAnswer:
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates (optimistic, most likely, pessimistic).',
+      'A network method for uncertain durations using optimistic, most likely, and pessimistic estimates.',
     fillBlankTemplate:
-      'PERT is a network analysis technique used to estimate project duration when there is high ___ using ___, ___ ___, and ___ estimates.',
-    fillBlanks: ['uncertainty', 'optimistic', 'most', 'likely', 'pessimistic'],
+      'A network method for ___ durations using ___, ___ ___, and ___ estimates.',
+    fillBlanks: ['uncertain', 'optimistic', 'most', 'likely', 'pessimistic'],
     rubric: [
       { concept: 'network analysis / estimate duration', labelEs: 'Técnica de red para estimar duración', synonyms: ['network', 'estimate', 'duration'], weight: 1.2 },
       { concept: 'high degree of uncertainty', labelEs: 'Cuando hay alta incertidumbre', synonyms: ['uncertainty', 'uncertain', 'risk'], weight: 1.3 },
@@ -1183,16 +1183,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Cost',
     question: 'Define "Cost" in project management.',
     options: [
-      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
-      'A significant event on a project that normally has no (zero) duration, useful for setting schedule goals and monitoring progress.',
-      'A framework for describing the phases of developing information systems (including models such as waterfall, spiral, prototyping, and RAD).',
-      'The amount of time an activity can be delayed without delaying the early start (ES) of any immediately following activities.',
+      'A resource sacrificed or given up to reach a specific objective, usually measured in money.',
+      'The time an activity can be delayed without delaying the early start of any next activity.',
+      'A significant project event with zero duration, used to set goals and track progress.',
+      'The time an activity can be delayed without delaying the planned project finish date.',
     ],
     correctAnswer:
-      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
+      'A resource sacrificed or given up to reach a specific objective, usually measured in money.',
     fillBlankTemplate:
-      'Cost is a ___ sacrificed or ___ to achieve a specific ___, or something given up in ___.',
-    fillBlanks: ['resource', 'foregone', 'objective', 'exchange'],
+      'A ___ sacrificed or given up to reach a specific ___.',
+    fillBlanks: ['resource', 'objective'],
     rubric: [
       { concept: 'resource sacrificed or foregone', labelEs: 'Recurso sacrificado o renunciado', synonyms: ['resource', 'sacrificed', 'foregone', 'given up'], weight: 2 },
       { concept: 'achieve a specific objective / monetary', labelEs: 'Para lograr un objetivo específico (medido en dinero)', synonyms: ['objective', 'goal', 'exchange', 'monetary', 'dollars'], weight: 2 },
@@ -1218,15 +1218,15 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Reserves (Contingency & Management)',
     question: 'Define "Reserves" (including Contingency Reserves and Management Reserves).',
     options: [
-      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns, while management reserves cover unknown unknowns.',
-      'Contingency plans are predefined actions the project team will take if an identified risk event occurs; fallback plans are developed for high-impact risks and activated if initial attempts to reduce the risk are not effective.',
-      'Status reports describe where the project stands at a specific point in time in terms of scope, time, and cost goals; progress reports describe what the project team has accomplished during a certain time period.',
-      'A network analysis technique used to estimate project duration when there is a high degree of uncertainty about individual activity duration estimates, using probabilistic three-point estimates.',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
+      'Contingency plans are predefined actions if a risk happens; fallback plans are backups for high-impact risks if mitigation fails.',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
     ],
     correctAnswer:
-      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns (included in the cost baseline), while management reserves cover unknown unknowns (not included in the cost baseline).',
+      'Extra funds for cost risk: contingency covers known unknowns (in baseline); management covers unknown unknowns (outside baseline).',
     fillBlankTemplate:
-      'Reserves are dollars included to mitigate cost ___: ___ reserves cover known unknowns (in cost baseline), while ___ reserves cover unknown unknowns (not in cost baseline).',
+      'Extra funds for cost ___: ___ covers known unknowns; ___ covers unknown unknowns.',
     fillBlanks: ['risk', 'contingency', 'management'],
     rubric: [
       { concept: 'mitigate cost risk', labelEs: 'Dinero incluido para mitigar riesgo de costo', synonyms: ['mitigate', 'cost risk', 'risk', 'dollars', 'funds'], weight: 1 },
@@ -1254,15 +1254,15 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Earned Value Management (EVM)',
     question: 'Define "Earned Value Management (EVM)".',
     options: [
-      'A project performance measurement technique that integrates scope, time, and cost data to compare actual performance against project baselines.',
-      'A histogram ordered by frequency of occurrence that helps identify and prioritize the vital few contributors accounting for most quality problems (80-20 rule).',
-      'A structured review of specific quality management activities that helps identify lessons learned that could improve performance on current or future projects.',
-      'A resource sacrificed or foregone to achieve a specific objective, or something given up in exchange, usually measured in monetary amounts.',
+      'A performance measurement method that integrates scope, time, and cost data against baselines.',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
     ],
     correctAnswer:
-      'A project performance measurement technique that integrates scope, time, and cost data to compare actual performance against project baselines.',
+      'A performance measurement method that integrates scope, time, and cost data against baselines.',
     fillBlankTemplate:
-      'EVM is a project ___ measurement technique that integrates ___, ___, and ___ data.',
+      'A ___ method that integrates ___, ___, and ___ data against baselines.',
     fillBlanks: ['performance', 'scope', 'time', 'cost'],
     rubric: [
       { concept: 'performance measurement technique', labelEs: 'Técnica de medición del desempeño del proyecto', synonyms: ['performance', 'measurement', 'technique'], weight: 1.5 },
@@ -1289,16 +1289,16 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Cost Baseline',
     question: 'Define "Cost Baseline".',
     options: [
-      'A time-phased budget that project managers use to measure and monitor cost performance.',
-      'A network diagramming technique used to predict total project duration by determining the critical path.',
-      'The actual amount of time worked on an activity plus elapsed time (distinct from effort).',
-      'A product produced as part of a project, which can be product-related or process-related.',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'A network method for uncertain durations using optimistic, most likely, and pessimistic estimates.',
+      'A RAM chart showing four roles: Responsibility, Accountability (only one per row), Consultation, and Informed.',
     ],
     correctAnswer:
-      'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
+      'A time-phased budget used to monitor cost performance; includes contingency reserves, not management reserves.',
     fillBlankTemplate:
-      'A cost baseline is a ___-___ budget used to measure and monitor cost ___; it includes ___ reserves but not ___ reserves.',
-    fillBlanks: ['time', 'phased', 'performance', 'contingency', 'management'],
+      'A ___-___ budget to monitor cost; includes ___ reserves, not ___ reserves.',
+    fillBlanks: ['time', 'phased', 'contingency', 'management'],
     rubric: [
       { concept: 'time-phased budget', labelEs: 'Presupuesto distribuido en el tiempo (time-phased)', synonyms: ['time-phased', 'time phased', 'budget'], weight: 1.5 },
       { concept: 'measure and monitor cost performance', labelEs: 'Medir y monitorear desempeño de costos', synonyms: ['measure', 'monitor', 'performance'], weight: 1.5 },
@@ -1324,15 +1324,15 @@ export const T3_QUESTIONS: Question[] = [
     term: 'Life Cycle Costing',
     question: 'Define "Life Cycle Costing".',
     options: [
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
-      'The amount of time an activity can be delayed from its early start without delaying the planned project finish date.',
-      'A network diagramming technique used to predict total project duration by determining the critical path.',
-      'A technique for resolving resource conflicts by delaying tasks and creating a smoother distribution of resource usage.',
+      'Total cost of ownership: considering both development costs and ongoing support costs.',
+      'A significant project event with zero duration, used to set goals and track progress.',
+      'The time an activity can be delayed without delaying the planned project finish date.',
+      'A network technique that finds the longest path to predict total project duration.',
     ],
     correctAnswer:
-      'Considering the total cost of ownership, or development plus support costs, for a project throughout its entire life cycle.',
+      'Total cost of ownership: considering both development costs and ongoing support costs.',
     fillBlankTemplate:
-      'Life cycle costing considers the total cost of ___, or ___ plus ___ costs, for a project.',
+      'Total cost of ___: considering both ___ and ___ costs.',
     fillBlanks: ['ownership', 'development', 'support'],
     rubric: [
       { concept: 'total cost of ownership', labelEs: 'Costo total de propiedad (TCO)', synonyms: ['total cost of ownership', 'tco', 'ownership', 'big-picture'], weight: 2 },

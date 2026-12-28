@@ -475,15 +475,15 @@ export const T8_QUESTIONS: Question[] = [
     question: 'Define "Procurement" (Project Procurement Management).',
     options: [
       'Acquiring goods and services for a project from an outside source.',
-      'The tendency for project scope to keep getting bigger and bigger during a project.',
-      'A framework for describing the phases of developing information systems.',
-      'The degree to which a set of inherent characteristics fulfills requirements.',
+      'All the work to create the project products and the processes used to create them.',
+      'The actual time worked on an activity plus elapsed calendar time.',
+      'A framework describing the phases of developing information systems.',
     ],
     correctAnswer:
-      'Acquiring goods and services for a project from an outside source (suppliers, sellers, vendors, or contractors outside the performing organization).',
+      'Acquiring goods and services for a project from an outside source.',
     fillBlankTemplate:
-      'Procurement means ___ goods and ___ for a project from an ___ source.',
-    fillBlanks: ['acquiring', 'services', 'outside'],
+      '___ goods and ___ for a project from an ___ source.',
+    fillBlanks: ['Acquiring', 'services', 'outside'],
     rubric: [
       { concept: 'acquiring goods and services', labelEs: 'Adquirir bienes y servicios', synonyms: ['acquiring', 'acquire', 'goods', 'services', 'purchasing', 'outsourcing'], weight: 2 },
       { concept: 'from outside source / performing organization', labelEs: 'De una fuente externa a la organización ejecutora', synonyms: ['outside', 'external', 'supplier', 'seller', 'vendor'], weight: 2 },
@@ -508,15 +508,15 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Statement of Work (SOW)',
     question: 'Define "Statement of Work (SOW)" (and Contract SOW).',
     options: [
-      'A description of the work required for a procurement.',
-      'Acquiring goods and services for a project from an outside source.',
-      'The cost of conformance plus the cost of nonconformance.',
-      'A framework for describing the phases of developing information systems.',
+      'A clear description of required contract work so suppliers can check capability and set a price.',
+      'Formal acceptance of completed deliverables, usually through customer inspection and sign-off.',
+      'Adding resources to shorten the schedule for the least extra cost (usually raises total cost).',
+      'A performance measurement method that integrates scope, time, and cost data against baselines.',
     ],
     correctAnswer:
-      'A description of the work required for a procurement (a type of scope statement detailed enough for prospective suppliers to determine whether they can deliver the goods/services and set a price).',
+      'A clear description of required contract work so suppliers can check capability and set a price.',
     fillBlankTemplate:
-      'A Statement of Work (SOW) is a ___ of the ___ required for a procurement so prospective suppliers can determine capability and ___.',
+      'A clear ___ of required ___ so suppliers can set a ___.',
     fillBlanks: ['description', 'work', 'price'],
     rubric: [
       { concept: 'description of work required for procurement', labelEs: 'Descripción detallada del trabajo requerido para la adquisición/contrato', synonyms: ['description', 'work required', 'procurement', 'contract', 'scope'], weight: 2.5 },
@@ -542,16 +542,16 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Point of Total Assumption (PTA)',
     question: 'Define "Point of Total Assumption (PTA)".',
     options: [
-      'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
-      'A technique for making cost and schedule trade-offs to obtain the greatest amount of schedule compression for the least incremental cost (often increasing total project cost).',
-      'A simulation technique that simulates a model’s outcome many times using probability distributions to produce a statistical distribution of possible schedule or cost results.',
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
+      'A table recording identified risk events, root causes, triggers, responses, owners, probability, impact, and status.',
+      'The leading agile method for complex, innovative projects using short sprints, 3 roles, 3 artifacts, and 4 ceremonies.',
+      'A clear description of required contract work so suppliers can check capability and set a price.',
     ],
     correctAnswer:
-      'In a Fixed-Price Incentive Fee (FPIF) contract, the cost point at which the contractor assumes total responsibility for each additional dollar of contract cost.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
     fillBlankTemplate:
-      'PTA is the ___ at which the ___ assumes ___ responsibility for each additional dollar of contract cost.',
-    fillBlanks: ['cost', 'contractor', 'total'],
+      'The ___ point where the ___ takes ___ responsibility for every extra dollar.',
+    fillBlanks: ['cost', 'seller', 'total'],
     rubric: [
       { concept: 'cost point in FPIF contract', labelEs: 'Punto de costo en un contrato FPIF', synonyms: ['cost', 'fpif', 'ceiling price', 'target'], weight: 1.5 },
       { concept: 'contractor assumes total responsibility for additional cost', labelEs: 'El contratista asume responsabilidad total de cada dólar adicional', synonyms: ['contractor', 'seller', 'total responsibility', 'additional dollar', 'overrun'], weight: 2.5 },
@@ -576,15 +576,15 @@ export const T8_QUESTIONS: Question[] = [
     term: 'RFP vs. RFQ vs. RFI',
     question: 'Define "RFP", "RFQ", and "RFI".',
     options: [
-      'RFP (Request for Proposal) solicits proposals when there are different approaches to meet buyer needs; RFQ (Request for Quote) solicits price bids for standard clearly defined items; RFI (Request for Information) is used beforehand to gather market information.',
-      'Dollars included in a cost estimate to mitigate cost risk by allowing for difficult-to-predict future situations: contingency reserves cover known unknowns (included in the cost baseline), while management reserves cover unknown unknowns (not included in the cost baseline).',
-      'A type of RAM showing four key stakeholder roles per task: Responsibility (who does it), Accountability (who signs off/has authority—only one per row), Consultation (who provides needed info), and Informed (who is notified of status and results).',
-      'A document (often displayed as a table or spreadsheet) containing the results of risk management processes, documenting potential risk events and details such as rank, root cause, triggers, responses, risk owner, probability, impact, and status.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'A data-driven quality system that reduces variation, targeting at most 3.4 defects per million opportunities via DMAIC.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'A meeting with prospective sellers before bidding so everyone shares the same understanding of buyer needs.',
     ],
     correctAnswer:
-      'RFP (Request for Proposal) solicits proposals when there are different approaches to meet buyer needs; RFQ (Request for Quote) solicits price bids for standard clearly defined items; RFI (Request for Information) is used beforehand to gather market information.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
     fillBlankTemplate:
-      '___ solicits proposals for varied approaches; ___ solicits price quotes for standard items; ___ gathers information before issuing an RFP or RFQ.',
+      '___ asks for proposals; ___ asks for price quotes; ___ gathers info beforehand.',
     fillBlanks: ['RFP', 'RFQ', 'RFI'],
     rubric: [
       { concept: 'RFP = proposals / different approaches', labelEs: 'RFP: solicita propuestas cuando hay distintos enfoques', synonyms: ['rfp', 'proposal', 'proposals', 'approaches'], weight: 1.4 },
@@ -611,16 +611,16 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Bidders’ Conference',
     question: 'Define "Bidders’ Conference".',
     options: [
-      'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
-      'A description of the work required for a procurement (a type of scope statement detailed enough for prospective suppliers to determine whether they can deliver the goods/services and set a price).',
-      'Residual risks are risks that remain after all response strategies have been implemented; secondary risks are risks that arise as a direct result of implementing a risk response.',
-      'A Scrum artifact that graphically displays the cumulative work remaining (in estimated hours or points) in a sprint on a day-by-day basis compared against an idealized burndown line.',
+      'A meeting with prospective sellers before bidding so everyone shares the same understanding of buyer needs.',
+      'Status reports show where the project stands at one point in time; progress reports show what was accomplished over a period.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
     ],
     correctAnswer:
-      'A meeting with prospective sellers prior to preparation of their proposals or bids to ensure everyone has a clear, common understanding of the buyer’s desired products or services.',
+      'A meeting with prospective sellers before bidding so everyone shares the same understanding of buyer needs.',
     fillBlankTemplate:
-      'A bidders’ conference is a meeting with prospective ___ prior to preparing their ___ to ensure a clear, common ___ of buyer needs.',
-    fillBlanks: ['sellers', 'proposals', 'understanding'],
+      'A meeting with prospective ___ before ___ to build a shared ___ of buyer needs.',
+    fillBlanks: ['sellers', 'bidding', 'understanding'],
     rubric: [
       { concept: 'meeting with prospective sellers before bidding', labelEs: 'Reunión con posibles vendedores antes de preparar ofertas', synonyms: ['meeting', 'prospective sellers', 'sellers', 'bidders', 'prior'], weight: 2 },
       { concept: 'clear common understanding of requirements', labelEs: 'Asegurar comprensión clara y común de los requisitos', synonyms: ['common understanding', 'clear', 'understanding', 'buyer'], weight: 2 },
@@ -645,15 +645,15 @@ export const T8_QUESTIONS: Question[] = [
     term: 'Constructive Change Order',
     question: 'Define "Constructive Change Order".',
     options: [
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
-      'Acquiring goods and services for a project from an outside source (suppliers, sellers, vendors, or contractors outside the performing organization).',
-      'A Scrum artifact that graphically displays the cumulative work remaining in a sprint on a day-by-day basis compared against an idealized burndown line.',
-      'A time-phased budget that project managers use to measure and monitor cost performance (includes contingency reserves, but not management reserves).',
+      'Informal acts or omissions by someone with real or apparent authority that legally act as a written change order.',
+      'A meeting with prospective sellers before bidding so everyone shares the same understanding of buyer needs.',
+      'RFP asks for solution proposals; RFQ asks for price quotes on standard items; RFI gathers info beforehand.',
+      'The cost point in an FPIF contract where the seller takes 100% responsibility for every extra dollar.',
     ],
     correctAnswer:
-      'Oral or written acts or omissions by someone with actual or apparent authority that can be construed to have the same effect as a written change order.',
+      'Informal acts or omissions by someone with real or apparent authority that legally act as a written change order.',
     fillBlankTemplate:
-      'A constructive change order consists of oral or written acts or ___ by someone with actual or ___ authority that have the same effect as a ___ change order.',
+      'Informal acts or ___ by someone with ___ authority that act as a ___ change order.',
     fillBlanks: ['omissions', 'apparent', 'written'],
     rubric: [
       { concept: 'oral or written acts/omissions', labelEs: 'Actos u omisiones orales o escritos', synonyms: ['oral', 'written', 'acts', 'omissions'], weight: 1.5 },
