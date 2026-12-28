@@ -16,6 +16,7 @@ import {
   ChevronRight,
   Check,
   X,
+  Lock,
 } from 'lucide-react';
 import {
   TOP25_DEFINITIONS,
@@ -83,6 +84,50 @@ function evaluateKeywords(answer: string, keywords: string[]) {
   return { hit, missed, pct };
 }
 
+function normalizeWordsForExact(text: string): string[] {
+  return text
+    .toLowerCase()
+    .replace(/[-–—]/g, ' ')
+    .replace(/[^a-z0-9.\s]/g, ' ')
+    .replace(/\.(?!\d)/g, ' ')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+}
+
+function evaluateExactDefinition(answer: string, targetDefinition: string) {
+  const userWords = normalizeWordsForExact(answer);
+  const targetWords = normalizeWordsForExact(targetDefinition);
+  const exact =
+    userWords.length === targetWords.length &&
+    userWords.every((w, i) => w === targetWords[i]);
+
+  // Word-level match check preserving order via LCS-style greedy lookahead
+  let ui = 0;
+  const wordResults = targetWords.map((tw) => {
+    const foundIdx = userWords.indexOf(tw, ui);
+    if (foundIdx !== -1 && foundIdx <= ui + 3) {
+      ui = foundIdx + 1;
+      return { word: tw, matched: true };
+    }
+    return { word: tw, matched: false };
+  });
+
+  const matchedCount = wordResults.filter((r) => r.matched).length;
+  const pct = exact
+    ? 100
+    : Math.min(99, Math.round((matchedCount / Math.max(1, targetWords.length)) * 100));
+
+  return {
+    exact,
+    pct,
+    matchedCount,
+    totalCount: targetWords.length,
+    wordResults,
+    extraWords: Math.max(0, userWords.length - targetWords.length),
+  };
+}
+
 export const Top25Page: React.FC = () => {
   const { lang } = useT();
   const isEs = lang === 'es';
@@ -111,6 +156,9 @@ export const Top25Page: React.FC = () => {
   // Write mode state
   const [writtenText, setWrittenText] = useState('');
   const [writeChecked, setWriteChecked] = useState(false);
+  const [writeStrictMode, setWriteStrictMode] = useState<'keywords' | 'exact'>('keywords');
+  const [writeAttempts, setWriteAttempts] = useState(1);
+  const writeTextareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   useEffect(() => {
     try {
@@ -149,10 +197,15 @@ export const Top25Page: React.FC = () => {
       setBlankSubmitted(false);
       setWrittenText('');
       setWriteChecked(false);
+      setWriteAttempts(1);
       setCardFlipped(false);
       if (mode === 'blanks') {
         setTimeout(() => {
           blankInputRefs.current[0]?.focus();
+        }, 40);
+      } else if (mode === 'write') {
+        setTimeout(() => {
+          writeTextareaRef.current?.focus();
         }, 40);
       }
     }
@@ -246,8 +299,28 @@ export const Top25Page: React.FC = () => {
 
   const writeEval = useMemo(() => {
     if (!currentItem || !writeChecked) return null;
-    return evaluateKeywords(writtenText, currentItem.keywords);
-  }, [currentItem, writeChecked, writtenText]);
+    const kw = evaluateKeywords(writtenText, currentItem.keywords);
+    const ex = evaluateExactDefinition(writtenText, currentItem.definition);
+    const isPerfect = writeStrictMode === 'exact' ? ex.exact : kw.pct === 100;
+    return { kw, ex, isPerfect };
+  }, [currentItem, writeChecked, writtenText, writeStrictMode]);
+
+  useEffect(() => {
+    if (mode === 'write' && currentItem && writeEval?.isPerfect) {
+      markMemorized(currentItem.id, true);
+    }
+  }, [mode, currentItem?.id, writeEval?.isPerfect]);
+
+  const handleWriteRetry = () => {
+    if (!currentItem) return;
+    markMemorized(currentItem.id, false);
+    setWrittenText('');
+    setWriteChecked(false);
+    setWriteAttempts((a) => a + 1);
+    setTimeout(() => {
+      writeTextareaRef.current?.focus();
+    }, 40);
+  };
 
   const totalMemorized = memorizedIds.length;
   const totalPct = Math.round((totalMemorized / TOP25_DEFINITIONS.length) * 100);
@@ -903,10 +976,10 @@ export const Top25Page: React.FC = () => {
         </div>
       )}
 
-      {/* ==================== MODE 4: WRITE FROM MEMORY ==================== */}
+      {/* ==================== MODE 4: WRITE FROM MEMORY (STRICT 100%) ==================== */}
       {mode === 'write' && currentItem && (
         <div className="max-w-2xl mx-auto rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#12131f] p-5 sm:p-7 space-y-5">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-2">
             <span
               className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${
                 getPriorityMeta(currentItem.priority).badgeClass
@@ -914,9 +987,55 @@ export const Top25Page: React.FC = () => {
             >
               {getPriorityMeta(currentItem.priority).emoji} #{currentItem.rank} · {currentItem.priority}
             </span>
-            <span className="text-xs text-slate-500 dark:text-slate-400">
-              {deckIndex + 1} / {deck.length}
+
+            <div className="flex items-center gap-2">
+              {writeAttempts > 1 && (
+                <span className="rounded-full bg-amber-500/15 border border-amber-500/30 px-2.5 py-0.5 text-[11px] font-semibold text-amber-600 dark:text-amber-300">
+                  {isEs ? `Intento #${writeAttempts}` : `Attempt #${writeAttempts}`}
+                </span>
+              )}
+              <span className="text-xs text-slate-500 dark:text-slate-400">
+                {deckIndex + 1} / {deck.length}
+              </span>
+            </div>
+          </div>
+
+          {/* Strictness selector */}
+          <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-slate-50 dark:bg-[#0d0e16] border border-slate-200 dark:border-slate-800 px-3 py-2">
+            <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-slate-600 dark:text-slate-400">
+              <Lock className="h-3.5 w-3.5 text-rose-400" />
+              <span>
+                {isEs ? 'Avance bloqueado hasta lograr 100%:' : 'Locked until 100% correct:'}
+              </span>
             </span>
+            <div className="inline-flex rounded-lg bg-slate-200/70 dark:bg-slate-800 p-0.5 text-[11px] font-semibold">
+              <button
+                onClick={() => {
+                  setWriteStrictMode('keywords');
+                  setWriteChecked(false);
+                }}
+                className={`rounded-md px-2.5 py-1 transition-colors ${
+                  writeStrictMode === 'keywords'
+                    ? 'bg-indigo-600 text-white'
+                    : 'text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                {isEs ? '100% Palabras Clave' : '100% Keywords'}
+              </button>
+              <button
+                onClick={() => {
+                  setWriteStrictMode('exact');
+                  setWriteChecked(false);
+                }}
+                className={`rounded-md px-2.5 py-1 transition-colors ${
+                  writeStrictMode === 'exact'
+                    ? 'bg-indigo-600 text-white'
+                    : 'text-slate-600 dark:text-slate-300'
+                }`}
+              >
+                {isEs ? '100% Frase Exacta' : '100% Exact Match'}
+              </button>
+            </div>
           </div>
 
           <div>
@@ -926,69 +1045,136 @@ export const Top25Page: React.FC = () => {
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white mt-1">
               {currentItem.term}
             </h2>
+            {currentItem.subPoints && writeStrictMode === 'keywords' && (
+              <p className="text-[11px] text-amber-600 dark:text-amber-300 mt-1">
+                💡{' '}
+                {isEs
+                  ? 'Incluye también Contingency y Management Reserves (y si van en el baseline).'
+                  : 'Also mention Contingency & Management Reserves (and baseline).'}
+              </p>
+            )}
           </div>
 
           <textarea
+            ref={writeTextareaRef}
             value={writtenText}
             onChange={(e) => setWrittenText(e.target.value)}
             disabled={writeChecked}
             rows={4}
+            onKeyDown={(e) => {
+              if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && !writeChecked && writtenText.trim()) {
+                e.preventDefault();
+                setWriteChecked(true);
+              }
+            }}
             placeholder={
               isEs
                 ? `Escribe en inglés la definición de "${currentItem.term}"...`
                 : `Write the English definition of "${currentItem.term}"...`
             }
-            className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-[#0d0e16] p-4 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            className="w-full rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-[#0d0e16] p-4 text-sm text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-indigo-500 disabled:opacity-75"
           />
 
           {!writeChecked ? (
             <button
               onClick={() => setWriteChecked(true)}
-              className="w-full rounded-xl bg-indigo-600 hover:bg-indigo-500 py-3 text-sm font-semibold text-white transition-colors"
+              disabled={!writtenText.trim()}
+              className="w-full rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:opacity-40 py-3 text-sm font-semibold text-white transition-colors"
             >
-              {isEs ? 'Comparar con la Definición Exacta' : 'Compare with Exact Definition'}
+              {isEs ? 'Comprobar Respuesta' : 'Check Answer'}
             </button>
           ) : (
             writeEval && (
               <div className="space-y-4 animate-fade-in">
-                <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-[#0d0e16] p-4 space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-                      {isEs ? 'Cobertura de palabras clave' : 'Keyword Coverage'}
-                    </span>
+                {/* Status Banner */}
+                <div
+                  className={`rounded-2xl border p-4 space-y-3 ${
+                    writeEval.isPerfect
+                      ? 'border-emerald-500/40 bg-emerald-500/10'
+                      : 'border-rose-500/40 bg-rose-500/10'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <div className="flex items-center gap-2 text-sm font-bold">
+                      {writeEval.isPerfect ? (
+                        <>
+                          <Check className="h-4 w-4 text-emerald-400 shrink-0" />
+                          <span className="text-emerald-600 dark:text-emerald-300">
+                            {isEs
+                              ? '¡100% Correcto! Ya podés pasar a la siguiente.'
+                              : '100% Correct! Unlocked next definition.'}
+                          </span>
+                        </>
+                      ) : (
+                        <>
+                          <Lock className="h-4 w-4 text-rose-400 shrink-0" />
+                          <span className="text-rose-600 dark:text-rose-300">
+                            {isEs
+                              ? 'Aún no es 100% — Leé la definición y volvé a escribirla.'
+                              : 'Not 100% yet — Study the definition and rewrite it.'}
+                          </span>
+                        </>
+                      )}
+                    </div>
                     <span
-                      className={`text-sm font-extrabold ${
-                        writeEval.pct >= 75
-                          ? 'text-emerald-500'
-                          : writeEval.pct >= 45
-                          ? 'text-amber-500'
-                          : 'text-rose-500'
+                      className={`text-sm font-extrabold shrink-0 ${
+                        writeEval.isPerfect ? 'text-emerald-500' : 'text-rose-500'
                       }`}
                     >
-                      {writeEval.pct}% ({writeEval.hit.length}/{currentItem.keywords.length})
+                      {writeStrictMode === 'exact'
+                        ? `${writeEval.ex.pct}%`
+                        : `${writeEval.kw.pct}% (${writeEval.kw.hit.length}/${currentItem.keywords.length})`}
                     </span>
                   </div>
 
-                  <div className="flex flex-wrap gap-1.5">
-                    {writeEval.hit.map((kw) => (
-                      <span
-                        key={kw}
-                        className="rounded-lg bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 text-xs font-semibold text-emerald-600 dark:text-emerald-300"
-                      >
-                        ✓ {kw}
-                      </span>
-                    ))}
-                    {writeEval.missed.map((kw) => (
-                      <span
-                        key={kw}
-                        className="rounded-lg bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-xs font-semibold text-rose-600 dark:text-rose-300"
-                      >
-                        ✗ {kw}
-                      </span>
-                    ))}
-                  </div>
+                  {/* Detailed Breakdown: Keywords OR Exact Words */}
+                  {writeStrictMode === 'keywords' ? (
+                    <div className="flex flex-wrap gap-1.5">
+                      {writeEval.kw.hit.map((kw) => (
+                        <span
+                          key={kw}
+                          className="rounded-lg bg-emerald-500/15 border border-emerald-500/30 px-2 py-0.5 text-xs font-semibold text-emerald-600 dark:text-emerald-300"
+                        >
+                          ✓ {kw}
+                        </span>
+                      ))}
+                      {writeEval.kw.missed.map((kw) => (
+                        <span
+                          key={kw}
+                          className="rounded-lg bg-rose-500/15 border border-rose-500/30 px-2 py-0.5 text-xs font-semibold text-rose-600 dark:text-rose-300"
+                        >
+                          ✗ {kw}
+                        </span>
+                      ))}
+                    </div>
+                  ) : (
+                    <div className="space-y-1.5">
+                      <div className="flex flex-wrap gap-1 text-xs leading-relaxed">
+                        {writeEval.ex.wordResults.map((wr, idx) => (
+                          <span
+                            key={idx}
+                            className={`rounded px-1.5 py-0.5 font-semibold ${
+                              wr.matched
+                                ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300'
+                                : 'bg-rose-500/20 text-rose-700 dark:text-rose-300 underline decoration-rose-400'
+                            }`}
+                          >
+                            {wr.word}
+                          </span>
+                        ))}
+                      </div>
+                      {writeEval.ex.extraWords > 0 && !writeEval.isPerfect && (
+                        <p className="text-[11px] text-amber-600 dark:text-amber-300">
+                          {isEs
+                            ? `Tip: escribiste ${writeEval.ex.extraWords} palabra(s) extra respecto a la frase exacta.`
+                            : `Tip: you wrote ${writeEval.ex.extraWords} extra word(s) compared to the exact sentence.`}
+                        </p>
+                      )}
+                    </div>
+                  )}
 
-                  <div className="pt-2 border-t border-slate-200 dark:border-slate-800 space-y-1.5">
+                  {/* Reference Definition */}
+                  <div className="pt-2.5 border-t border-slate-200/70 dark:border-slate-800 space-y-1.5">
                     <div className="text-[11px] font-bold uppercase tracking-wider text-indigo-500 dark:text-indigo-400">
                       {isEs ? 'Definición exacta a memorizar:' : 'Exact target definition:'}
                     </div>
@@ -1008,28 +1194,41 @@ export const Top25Page: React.FC = () => {
                   </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-3">
+                {/* Locked vs Unlocked Navigation */}
+                {!writeEval.isPerfect ? (
+                  <div className="space-y-2.5">
+                    <button
+                      onClick={handleWriteRetry}
+                      className="w-full rounded-xl bg-rose-600 hover:bg-rose-500 py-3.5 px-4 text-sm font-bold text-white transition-colors shadow-lg shadow-rose-500/20"
+                    >
+                      🔁 {isEs ? 'Ocultar definición y escribir de nuevo' : 'Hide definition & rewrite from memory'}
+                    </button>
+                    <div className="flex items-center justify-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+                      <Lock className="h-3 w-3" />
+                      <span>
+                        {isEs
+                          ? 'El botón "Siguiente" se desbloquea únicamente al lograr 100%.'
+                          : '"Next" unlocks only when you reach 100%.'}
+                      </span>
+                    </div>
+                  </div>
+                ) : (
                   <button
                     onClick={() => {
-                      markMemorized(currentItem.id, false);
-                      setWrittenText('');
-                      setWriteChecked(false);
-                    }}
-                    className="rounded-xl border border-rose-500/40 bg-rose-500/10 py-3 text-xs sm:text-sm font-bold text-rose-500 dark:text-rose-300"
-                  >
-                    🔁 {isEs ? 'Intentar de nuevo' : 'Try again'}
-                  </button>
-                  <button
-                    onClick={() => {
-                      markMemorized(currentItem.id, true);
                       if (deckIndex + 1 < deck.length) setDeckIndex(deckIndex + 1);
                       else setDeckIndex(0);
                     }}
-                    className="rounded-xl bg-emerald-600 hover:bg-emerald-500 py-3 text-xs sm:text-sm font-bold text-white"
+                    className="w-full rounded-xl bg-emerald-600 hover:bg-emerald-500 py-3.5 px-4 text-sm font-bold text-white transition-colors shadow-lg shadow-emerald-500/20"
                   >
-                    ✓ {isEs ? '¡Dominada! Siguiente →' : 'Mastered! Next →'}
+                    {deckIndex + 1 < deck.length
+                      ? isEs
+                        ? '✓ ¡100% Correcto! Siguiente Definición →'
+                        : '✓ 100% Correct! Next Definition →'
+                      : isEs
+                      ? '✓ ¡Completaste todas al 100%! Volver al inicio ↺'
+                      : '✓ All completed at 100%! Restart ↺'}
                   </button>
-                </div>
+                )}
               </div>
             )
           )}
