@@ -270,6 +270,14 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate, onStartPractic
           </button>
 
           <button
+            onClick={() => onNavigate('top25')}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-rose-500/35 bg-rose-500/10 hover:bg-rose-500/20 text-rose-600 dark:text-rose-300 text-sm font-semibold transition-colors"
+          >
+            <Flame className="h-4 w-4 text-rose-500" />
+            <span>{lang === 'es' ? 'Top 25 Definiciones Final' : 'Top 25 Final Definitions'}</span>
+          </button>
+
+          <button
             onClick={() => onNavigate('exam')}
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-indigo-500/30 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-600 dark:text-indigo-300 text-sm font-medium transition-colors"
           >

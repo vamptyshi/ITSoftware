@@ -15,6 +15,7 @@ import {
   X,
   GraduationCap,
   Languages,
+  Flame,
 } from 'lucide-react';
 import { NavSection } from '../types';
 import { useAppStore } from '../store/useAppStore';
@@ -38,6 +39,7 @@ const NAV_ITEMS: {
   { id: 'study', labelKey: 'nav_study', icon: BookOpen },
   { id: 'flashcards', labelKey: 'nav_flashcards', icon: Layers },
   { id: 'definitions', labelKey: 'nav_definitions', icon: PenTool },
+  { id: 'top25', labelKey: 'nav_top25', icon: Flame },
   { id: 'mistakes', labelKey: 'nav_mistakes', icon: AlertCircle },
   { id: 'weak-topics', labelKey: 'nav_weak_topics', icon: TrendingDown },
   { id: 'exam', labelKey: 'nav_exam', icon: FileCheck2 },
@@ -104,6 +106,11 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 <Icon className={`h-4 w-4 ${isActive ? 'text-indigo-500 dark:text-indigo-400' : ''}`} />
                 <span>{t(item.labelKey)}</span>
               </span>
+              {item.id === 'top25' && (
+                <span className="rounded-full bg-rose-500/15 px-2 py-0.5 text-[10px] font-bold text-rose-500 dark:text-rose-400">
+                  25
+                </span>
+              )}
               {item.id === 'mistakes' && mistakeCount > 0 && (
                 <span className="rounded-full bg-rose-500/15 px-2 py-0.5 text-[11px] font-semibold text-rose-500 dark:text-rose-400">
                   {mistakeCount}

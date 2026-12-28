@@ -7,6 +7,7 @@ import { Dashboard } from './pages/Dashboard';
 import { StudyHub } from './pages/StudyHub';
 import { FlashcardsPage } from './pages/FlashcardsPage';
 import { DefinitionsPage } from './pages/DefinitionsPage';
+import { Top25Page } from './pages/Top25Page';
 import { MistakesPage } from './pages/MistakesPage';
 import { WeakTopicsPage } from './pages/WeakTopicsPage';
 import { ExamSimulatorPage } from './pages/ExamSimulatorPage';
@@ -93,6 +94,7 @@ const AppShell: React.FC = () => {
               {section === 'definitions' && (
                 <DefinitionsPage onStartPractice={(cfg) => setActivePractice(cfg)} />
               )}
+              {section === 'top25' && <Top25Page />}
               {section === 'mistakes' && (
                 <MistakesPage onStartPractice={(cfg) => setActivePractice(cfg)} />
               )}

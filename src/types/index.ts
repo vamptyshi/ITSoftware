@@ -197,6 +197,7 @@ export type NavSection =
   | 'study'
   | 'flashcards'
   | 'definitions'
+  | 'top25'
   | 'mistakes'
   | 'weak-topics'
   | 'exam'
