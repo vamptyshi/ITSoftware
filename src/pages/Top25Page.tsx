@@ -17,6 +17,8 @@ import {
   Check,
   X,
   Lock,
+  Target,
+  SkipForward,
 } from 'lucide-react';
 import {
   TOP25_DEFINITIONS,
@@ -136,6 +138,7 @@ export const Top25Page: React.FC = () => {
   const [mode, setMode] = useState<StudyMode>('list');
   const [priorityFilter, setPriorityFilter] = useState<Top25Priority | 'ALL'>('ALL');
   const [onlyPending, setOnlyPending] = useState(false);
+  const [focusedId, setFocusedId] = useState<string | null>(null);
 
   // List mode controls
   const [hideAllDefs, setHideAllDefs] = useState(false);
@@ -170,15 +173,21 @@ export const Top25Page: React.FC = () => {
 
   const memorizedSet = useMemo(() => new Set(memorizedIds), [memorizedIds]);
 
+  const focusedItem = useMemo(
+    () => (focusedId ? TOP25_DEFINITIONS.find((d) => d.id === focusedId) ?? null : null),
+    [focusedId]
+  );
+
   const filteredItems = useMemo(() => {
+    if (focusedItem) return [focusedItem];
     return TOP25_DEFINITIONS.filter((item) => {
       if (priorityFilter !== 'ALL' && item.priority !== priorityFilter) return false;
       if (onlyPending && memorizedSet.has(item.id)) return false;
       return true;
     });
-  }, [priorityFilter, onlyPending, memorizedSet]);
+  }, [focusedItem, priorityFilter, onlyPending, memorizedSet]);
 
-  // Rebuild interactive deck when filters or mode change
+  // Rebuild interactive deck when filters, focus, or mode change
   useEffect(() => {
     setDeck(filteredItems);
     setDeckIndex(0);
@@ -186,7 +195,22 @@ export const Top25Page: React.FC = () => {
     setBlankSubmitted(false);
     setWrittenText('');
     setWriteChecked(false);
-  }, [priorityFilter, onlyPending, mode]);
+  }, [focusedId, priorityFilter, onlyPending, mode]);
+
+  const handlePracticeSingle = (id: string, targetMode: StudyMode = 'write') => {
+    setFocusedId(id);
+    setMode(targetMode);
+    setDeckIndex(0);
+    setWriteChecked(false);
+    setWrittenText('');
+    setBlankSubmitted(false);
+    setCardFlipped(false);
+  };
+
+  const handleSkipNext = () => {
+    if (deck.length <= 1) return;
+    setDeckIndex((i) => (i + 1 < deck.length ? i + 1 : 0));
+  };
 
   const currentItem = deck[deckIndex];
 
@@ -389,7 +413,10 @@ export const Top25Page: React.FC = () => {
               return (
                 <button
                   key={p.id}
-                  onClick={() => setPriorityFilter(active ? 'ALL' : p.id)}
+                  onClick={() => {
+                    setFocusedId(null);
+                    setPriorityFilter(active ? 'ALL' : p.id);
+                  }}
                   className={`rounded-xl border p-2.5 text-left transition-all ${
                     active
                       ? 'border-indigo-500 bg-indigo-500/10 ring-1 ring-indigo-500/30'
@@ -446,9 +473,35 @@ export const Top25Page: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
+          {/* Specific definition picker */}
+          <select
+            value={focusedId ?? ''}
+            onChange={(e) => {
+              const val = e.target.value;
+              if (!val) {
+                setFocusedId(null);
+              } else {
+                handlePracticeSingle(val, mode === 'list' ? 'write' : mode);
+              }
+            }}
+            className="rounded-xl border border-indigo-500/35 bg-white dark:bg-[#12131f] px-3 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 max-w-[230px]"
+          >
+            <option value="">
+              {isEs ? '🎯 Estudiar una específica...' : '🎯 Focus one definition...'}
+            </option>
+            {TOP25_DEFINITIONS.map((d) => (
+              <option key={d.id} value={d.id}>
+                #{d.rank} · {d.term}
+              </option>
+            ))}
+          </select>
+
           <select
             value={priorityFilter}
-            onChange={(e) => setPriorityFilter(e.target.value as Top25Priority | 'ALL')}
+            onChange={(e) => {
+              setFocusedId(null);
+              setPriorityFilter(e.target.value as Top25Priority | 'ALL');
+            }}
             className="rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#12131f] px-3 py-2 text-xs font-medium text-slate-700 dark:text-slate-200"
           >
             <option value="ALL">{isEs ? 'Todas las prioridades (25)' : 'All Priorities (25)'}</option>
@@ -463,7 +516,10 @@ export const Top25Page: React.FC = () => {
             <input
               type="checkbox"
               checked={onlyPending}
-              onChange={(e) => setOnlyPending(e.target.checked)}
+              onChange={(e) => {
+                setFocusedId(null);
+                setOnlyPending(e.target.checked);
+              }}
               className="rounded border-slate-400 text-indigo-600 focus:ring-indigo-500"
             />
             <span>{isEs ? 'Solo pendientes' : 'Pending only'}</span>
@@ -480,6 +536,33 @@ export const Top25Page: React.FC = () => {
           )}
         </div>
       </div>
+
+      {/* Active Single-Definition Focus Banner */}
+      {focusedItem && (
+        <div className="rounded-2xl border border-indigo-500/40 bg-indigo-500/10 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-indigo-700 dark:text-indigo-200">
+            <Target className="h-4 w-4 text-indigo-500 dark:text-indigo-400 shrink-0" />
+            <span>
+              {isEs ? 'Estudiando solo:' : 'Focused on:'}{' '}
+              <strong className="text-slate-900 dark:text-white">
+                #{focusedItem.rank} · {focusedItem.term}
+              </strong>
+            </span>
+          </div>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={() => {
+                setFocusedId(null);
+                setMode('list');
+              }}
+              className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-500/35 bg-white/80 dark:bg-[#12131f] px-3 py-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-300 hover:bg-indigo-500/20 transition-colors"
+            >
+              <X className="h-3.5 w-3.5" />
+              <span>{isEs ? 'Ver todas (25)' : 'Show all (25)'}</span>
+            </button>
+          </div>
+        </div>
+      )}
 
       {/* Empty filter state */}
       {filteredItems.length === 0 && (
@@ -583,26 +666,37 @@ export const Top25Page: React.FC = () => {
                             </h3>
                           </div>
 
-                          <button
-                            onClick={() => toggleMemorized(item.id)}
-                            className={`shrink-0 inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
-                              isMem
-                                ? 'bg-emerald-600 text-white'
-                                : 'border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-500'
-                            }`}
-                          >
-                            {isMem ? (
-                              <>
-                                <CheckCircle2 className="h-3.5 w-3.5" />
-                                <span>{isEs ? 'Memorizada' : 'Memorized'}</span>
-                              </>
-                            ) : (
-                              <>
-                                <Circle className="h-3.5 w-3.5" />
-                                <span>{isEs ? 'Marcar' : 'Mark'}</span>
-                              </>
-                            )}
-                          </button>
+                          <div className="flex items-center gap-2 shrink-0">
+                            <button
+                              onClick={() => handlePracticeSingle(item.id, 'write')}
+                              className="inline-flex items-center gap-1.5 rounded-xl border border-indigo-500/35 bg-indigo-500/10 hover:bg-indigo-500/20 px-3 py-1.5 text-xs font-semibold text-indigo-600 dark:text-indigo-300 transition-colors"
+                              title={isEs ? 'Practicar solo esta definición' : 'Practice only this definition'}
+                            >
+                              <Target className="h-3.5 w-3.5" />
+                              <span>{isEs ? 'Estudiar esta' : 'Study this'}</span>
+                            </button>
+
+                            <button
+                              onClick={() => toggleMemorized(item.id)}
+                              className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-semibold transition-colors ${
+                                isMem
+                                  ? 'bg-emerald-600 text-white'
+                                  : 'border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-emerald-500/50 hover:text-emerald-500'
+                              }`}
+                            >
+                              {isMem ? (
+                                <>
+                                  <CheckCircle2 className="h-3.5 w-3.5" />
+                                  <span>{isEs ? 'Memorizada' : 'Memorized'}</span>
+                                </>
+                              ) : (
+                                <>
+                                  <Circle className="h-3.5 w-3.5" />
+                                  <span>{isEs ? 'Marcar' : 'Mark'}</span>
+                                </>
+                              )}
+                            </button>
+                          </div>
                         </div>
 
                         {/* Definition body (tap to reveal in Hide Mode) */}
@@ -896,13 +990,22 @@ export const Top25Page: React.FC = () => {
           </p>
 
           {!blankSubmitted ? (
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2.5">
               <button
                 onClick={handleBlankSubmit}
                 className="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-500 py-3 text-sm font-semibold text-white transition-colors"
               >
                 {isEs ? 'Comprobar Respuesta' : 'Check Answer'}
               </button>
+              {deck.length > 1 && (
+                <button
+                  onClick={handleSkipNext}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 px-4 py-3 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition-colors"
+                >
+                  <span>{isEs ? 'Saltar' : 'Skip'}</span>
+                  <SkipForward className="h-4 w-4" />
+                </button>
+              )}
             </div>
           ) : (
             <div className="space-y-4 animate-fade-in">
@@ -955,21 +1058,45 @@ export const Top25Page: React.FC = () => {
                   ✓ {isEs ? 'Marcar memorizada' : 'Mark memorized'}
                 </button>
 
-                <button
-                  onClick={() => {
-                    if (deckIndex + 1 < deck.length) setDeckIndex(deckIndex + 1);
-                    else setDeckIndex(0);
-                  }}
-                  className="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-500 py-2.5 px-4 text-sm font-semibold text-white"
-                >
-                  {deckIndex + 1 < deck.length
-                    ? isEs
-                      ? 'Siguiente Definición →'
-                      : 'Next Definition →'
-                    : isEs
-                    ? 'Volver al inicio ↺'
-                    : 'Restart Deck ↺'}
-                </button>
+                {focusedItem ? (
+                  <div className="flex-1 flex flex-wrap gap-2">
+                    <button
+                      onClick={() => {
+                        setBlankInputs(currentItem.fillBlanks.map(() => ''));
+                        setBlankSubmitted(false);
+                        setTimeout(() => blankInputRefs.current[0]?.focus(), 40);
+                      }}
+                      className="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-500 py-2.5 px-4 text-xs sm:text-sm font-semibold text-white"
+                    >
+                      🔁 {isEs ? 'Repetir esta' : 'Repeat this'}
+                    </button>
+                    <button
+                      onClick={() => {
+                        setFocusedId(null);
+                        setMode('list');
+                      }}
+                      className="rounded-xl border border-slate-200 dark:border-slate-700 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300"
+                    >
+                      {isEs ? '← Volver a la lista' : '← Back to list'}
+                    </button>
+                  </div>
+                ) : (
+                  <button
+                    onClick={() => {
+                      if (deckIndex + 1 < deck.length) setDeckIndex(deckIndex + 1);
+                      else setDeckIndex(0);
+                    }}
+                    className="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-500 py-2.5 px-4 text-sm font-semibold text-white"
+                  >
+                    {deckIndex + 1 < deck.length
+                      ? isEs
+                        ? 'Siguiente Definición →'
+                        : 'Next Definition →'
+                      : isEs
+                      ? 'Volver al inicio ↺'
+                      : 'Restart Deck ↺'}
+                  </button>
+                )}
               </div>
             </div>
           )}
@@ -1076,13 +1203,24 @@ export const Top25Page: React.FC = () => {
           />
 
           {!writeChecked ? (
-            <button
-              onClick={() => setWriteChecked(true)}
-              disabled={!writtenText.trim()}
-              className="w-full rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:opacity-40 py-3 text-sm font-semibold text-white transition-colors"
-            >
-              {isEs ? 'Comprobar Respuesta' : 'Check Answer'}
-            </button>
+            <div className="flex items-center gap-2.5">
+              <button
+                onClick={() => setWriteChecked(true)}
+                disabled={!writtenText.trim()}
+                className="flex-1 rounded-xl bg-indigo-600 hover:bg-indigo-500 disabled:opacity-40 py-3 text-sm font-semibold text-white transition-colors"
+              >
+                {isEs ? 'Comprobar Respuesta' : 'Check Answer'}
+              </button>
+              {deck.length > 1 && (
+                <button
+                  onClick={handleSkipNext}
+                  className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 px-4 py-3 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300 transition-colors"
+                >
+                  <span>{isEs ? 'Saltar' : 'Skip'}</span>
+                  <SkipForward className="h-4 w-4" />
+                </button>
+              )}
+            </div>
           ) : (
             writeEval && (
               <div className="space-y-4 animate-fade-in">
@@ -1203,14 +1341,48 @@ export const Top25Page: React.FC = () => {
                     >
                       🔁 {isEs ? 'Ocultar definición y escribir de nuevo' : 'Hide definition & rewrite from memory'}
                     </button>
-                    <div className="flex items-center justify-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
-                      <Lock className="h-3 w-3" />
-                      <span>
-                        {isEs
-                          ? 'El botón "Siguiente" se desbloquea únicamente al lograr 100%.'
-                          : '"Next" unlocks only when you reach 100%.'}
+                    <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
+                      <span className="inline-flex items-center gap-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+                        <Lock className="h-3 w-3" />
+                        <span>
+                          {isEs
+                            ? 'Avance normal bloqueado hasta lograr 100%.'
+                            : 'Normal advance locked until 100%.'}
+                        </span>
                       </span>
+                      {deck.length > 1 && (
+                        <button
+                          onClick={handleSkipNext}
+                          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 dark:border-slate-700 px-2.5 py-1 text-[11px] font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition-colors"
+                        >
+                          <span>{isEs ? 'Saltear a la siguiente' : 'Skip to next'}</span>
+                          <SkipForward className="h-3 w-3" />
+                        </button>
+                      )}
                     </div>
+                  </div>
+                ) : focusedItem ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button
+                      onClick={() => {
+                        setWrittenText('');
+                        setWriteChecked(false);
+                        setWriteAttempts(1);
+                        setTimeout(() => writeTextareaRef.current?.focus(), 40);
+                      }}
+                      className="rounded-xl bg-emerald-600 hover:bg-emerald-500 py-3 px-4 text-sm font-bold text-white transition-colors"
+                    >
+                      🔁 {isEs ? '¡100%! Practicar esta de nuevo' : '100%! Practice again'}
+                    </button>
+                    <button
+                      onClick={() => {
+                        setFocusedId(null);
+                        setMode('list');
+                      }}
+                      className="rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 py-3 px-4 text-sm font-semibold text-slate-700 dark:text-slate-200 transition-colors"
+                    >
+                      {isEs ? '← Elegir otra definición' : '← Pick another definition'}
+                    </button>
                   </div>
                 ) : (
                   <button
