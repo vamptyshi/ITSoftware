@@ -1,4 +1,4 @@
-const CACHE_NAME = 'it-pm-trainer-v5';
+const CACHE_NAME = 'it-pm-trainer-v6';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();

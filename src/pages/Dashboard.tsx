@@ -12,6 +12,7 @@ import {
   ArrowRight,
   CalendarClock,
   BookOpen,
+  FileText,
 } from 'lucide-react';
 import { ALL_QUESTIONS } from '../data/questions';
 import { CHAPTERS } from '../data/chapters';
@@ -275,6 +276,14 @@ export const Dashboard: React.FC<DashboardProps> = ({ onNavigate, onStartPractic
           >
             <Flame className="h-4 w-4 text-rose-500" />
             <span>{lang === 'es' ? 'Top 25 Definiciones Final' : 'Top 25 Final Definitions'}</span>
+          </button>
+
+          <button
+            onClick={() => onNavigate('top15-sa')}
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-violet-500/35 bg-violet-500/10 hover:bg-violet-500/20 text-violet-600 dark:text-violet-300 text-sm font-semibold transition-colors"
+          >
+            <FileText className="h-4 w-4 text-violet-500" />
+            <span>{lang === 'es' ? 'Top 15 Short Answers' : 'Top 15 Short Answers'}</span>
           </button>
 
           <button
